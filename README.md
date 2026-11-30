@@ -401,7 +401,7 @@ Sí, en el navegador. Hay además una app Android con widget de pantalla de inic
 
 ## Créditos, procedencia y licencia
 
-- **Código:** [licencia MIT](LICENSE).
+- **Código:** [licencia MIT](LICENSE). Lo que queda fuera se detalla en [NOTICE.md](NOTICE.md).
 - **Sprites:** el personaje, sus 202 fotogramas importados y las fotografías de referencia proceden del juguete *Cube World* de Radica Games, hoy de Mattel. Se conservan byte a byte en [`assets/reference/`](assets/reference/) y su procedencia y transformaciones están en [assets/PROVENANCE.md](assets/PROVENANCE.md). **No están cubiertos por la licencia MIT**, pertenecen a sus titulares y se incluyen con fines de documentación y homenaje. Este proyecto no está afiliado a Radica ni a Mattel.
 - **Escenas propias:** las más de cien actividades añadidas reutilizan la cabeza y el torso del personaje y declaran sus propias articulaciones, accesorios y tiempos.
 - Contexto público consultado: el catálogo de *Cube World* en The Spriters Resource y el repositorio `npjg/radica-cube-world-hack`.

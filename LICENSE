@@ -19,11 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Excluded from this license: the Cube World character sprites, the frames
-imported from them (sheet-data.js, assets/imported/, assets/reference/) and the
-reference photographs. Cube World is a product of Radica Games, now Mattel.
-They belong to their respective owners and are included for documentation and
-homage only. This project is not affiliated with Radica or Mattel.
