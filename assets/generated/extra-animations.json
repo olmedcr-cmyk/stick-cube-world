@@ -1,0 +1,1563 @@
+{
+  "schemaVersion": 1,
+  "count": 100,
+  "world": {
+    "columns": 3,
+    "rows": 3,
+    "cellSize": 32
+  },
+  "provenance": "100 escenas nuevas dibujadas por código con la cabeza y el torso de la referencia aportada. Accesorios, movimientos y duraciones propios; no son animaciones originales recuperadas de Radica.",
+  "categories": {
+    "viajes": "Entre cuadrados",
+    "deportes": "Deportes",
+    "juegos": "Juegos",
+    "musica": "Música",
+    "naturaleza": "Naturaleza",
+    "casa": "Casa",
+    "taller": "Taller",
+    "rutina": "Rutina",
+    "curiosidad": "Curiosidad",
+    "fantasia": "Fantasía"
+  },
+  "animations": [
+    {
+      "id": "ladder_up",
+      "label": "Escalera al piso de arriba",
+      "category": "viajes",
+      "description": "Sube peldaño a peldaño y entra en el cuadrado superior.",
+      "command": "Sube al cuadrado de arriba por la escalera",
+      "keywords": [
+        "sube por la escalera",
+        "escalera arriba",
+        "sube al cuadrado de arriba",
+        "subir por la escalera"
+      ],
+      "duration": 5.8,
+      "energy": "active",
+      "travel": {
+        "dx": 0,
+        "dy": -1
+      },
+      "number": 1
+    },
+    {
+      "id": "ladder_down",
+      "label": "Escalera al piso de abajo",
+      "category": "viajes",
+      "description": "Busca los peldaños con los pies y baja al cuadrado inferior.",
+      "command": "Baja al cuadrado de abajo por la escalera",
+      "keywords": [
+        "baja por la escalera",
+        "escalera abajo",
+        "baja al cuadrado",
+        "bajar escalera"
+      ],
+      "duration": 5.8,
+      "energy": "active",
+      "travel": {
+        "dx": 0,
+        "dy": 1
+      },
+      "number": 2
+    },
+    {
+      "id": "door_right",
+      "label": "Puerta de la derecha",
+      "category": "viajes",
+      "description": "Abre una puerta fina en el borde y visita la habitación derecha.",
+      "command": "Entra por la puerta de la derecha",
+      "keywords": [
+        "puerta derecha",
+        "ve al cuadrado derecho"
+      ],
+      "duration": 4.6,
+      "energy": "active",
+      "travel": {
+        "dx": 1,
+        "dy": 0
+      },
+      "number": 3
+    },
+    {
+      "id": "door_left",
+      "label": "Puerta de la izquierda",
+      "category": "viajes",
+      "description": "Empuja la puerta izquierda y atraviesa el marco.",
+      "command": "Entra por la puerta de la izquierda",
+      "keywords": [
+        "puerta izquierda",
+        "ve al cuadrado izquierdo"
+      ],
+      "duration": 4.6,
+      "energy": "active",
+      "travel": {
+        "dx": -1,
+        "dy": 0
+      },
+      "number": 4
+    },
+    {
+      "id": "rope_up",
+      "label": "Trepar por una cuerda",
+      "category": "viajes",
+      "description": "Alterna las manos para trepar hasta el vecino de arriba.",
+      "command": "Trepa por la cuerda",
+      "keywords": [
+        "trepar cuerda",
+        "subir cuerda"
+      ],
+      "duration": 6.4,
+      "energy": "active",
+      "travel": {
+        "dx": 0,
+        "dy": -1
+      },
+      "number": 5
+    },
+    {
+      "id": "slide_down",
+      "label": "Tobogán al piso inferior",
+      "category": "viajes",
+      "description": "Se desliza sentado por una curva hasta el cuadrado de abajo.",
+      "command": "Baja por el tobogán",
+      "keywords": [
+        "tobogan",
+        "deslizarse abajo"
+      ],
+      "duration": 4.2,
+      "energy": "active",
+      "travel": {
+        "dx": 0,
+        "dy": 1
+      },
+      "number": 6
+    },
+    {
+      "id": "bridge_right",
+      "label": "Puente entre cuadrados",
+      "category": "viajes",
+      "description": "Cruza una pasarela de tablas con los brazos en equilibrio.",
+      "command": "Cruza el puente hacia la derecha",
+      "keywords": [
+        "cruza el puente",
+        "puente derecho"
+      ],
+      "duration": 5.6,
+      "energy": "active",
+      "travel": {
+        "dx": 1,
+        "dy": 0
+      },
+      "number": 7
+    },
+    {
+      "id": "crawl_left",
+      "label": "Pasadizo a la izquierda",
+      "category": "viajes",
+      "description": "Se agacha para atravesar un pasadizo bajo entre habitaciones.",
+      "command": "Gatea por el pasadizo izquierdo",
+      "keywords": [
+        "gatea a la izquierda",
+        "pasadizo izquierdo"
+      ],
+      "duration": 6,
+      "energy": "active",
+      "travel": {
+        "dx": -1,
+        "dy": 0
+      },
+      "number": 8
+    },
+    {
+      "id": "elevator_up",
+      "label": "Ascensor de plataforma",
+      "category": "viajes",
+      "description": "Pulsa el botón y asciende sobre una pequeña plataforma.",
+      "command": "Sube en el ascensor",
+      "keywords": [
+        "ascensor",
+        "plataforma arriba"
+      ],
+      "duration": 5,
+      "energy": "calm",
+      "travel": {
+        "dx": 0,
+        "dy": -1
+      },
+      "number": 9
+    },
+    {
+      "id": "pole_down",
+      "label": "Barra de bombero",
+      "category": "viajes",
+      "description": "Abraza una barra y se deja caer al piso inferior.",
+      "command": "Baja por la barra de bombero",
+      "keywords": [
+        "barra de bombero",
+        "baja por la barra"
+      ],
+      "duration": 4.4,
+      "energy": "active",
+      "travel": {
+        "dx": 0,
+        "dy": 1
+      },
+      "number": 10
+    },
+    {
+      "id": "ball_bounce",
+      "label": "Botar una pelota",
+      "category": "deportes",
+      "description": "Bota una pelota junto al suelo y la sigue con la mano.",
+      "command": "Bota la pelota",
+      "keywords": [
+        "botar pelota",
+        "pelota rebotando",
+        "rebota una pelota",
+        "rebotar la pelota",
+        "juega a la pelota",
+        "jugar a la pelota"
+      ],
+      "duration": 4.8,
+      "energy": "active",
+      "number": 11
+    },
+    {
+      "id": "wall_ball",
+      "label": "Pelota contra la pared",
+      "category": "deportes",
+      "description": "Lanza contra el borde derecho y recoge el rebote.",
+      "command": "Lanza la pelota contra la pared",
+      "keywords": [
+        "pelota contra la pared",
+        "rebote en la pared"
+      ],
+      "duration": 5.4,
+      "energy": "active",
+      "number": 12
+    },
+    {
+      "id": "basketball",
+      "label": "Encestar",
+      "category": "deportes",
+      "description": "Flexiona, lanza en parábola y encesta en una canasta mínima.",
+      "command": "Encesta una pelota",
+      "keywords": [
+        "baloncesto",
+        "basket",
+        "encestar"
+      ],
+      "duration": 5.5,
+      "energy": "active",
+      "number": 13
+    },
+    {
+      "id": "football",
+      "label": "Tirar a portería",
+      "category": "deportes",
+      "description": "Chuta una pelota al arco y vuelve a colocar el pie.",
+      "command": "Chuta a la portería",
+      "keywords": [
+        "futbol",
+        "porteria",
+        "chuta"
+      ],
+      "duration": 5.6,
+      "energy": "active",
+      "number": 14
+    },
+    {
+      "id": "tennis",
+      "label": "Tenis contra el borde",
+      "category": "deportes",
+      "description": "Golpea una pelota con una raqueta de aro y prepara el siguiente golpe.",
+      "command": "Juega al tenis",
+      "keywords": [
+        "tenis",
+        "raqueta de tenis"
+      ],
+      "duration": 5.2,
+      "energy": "active",
+      "number": 15
+    },
+    {
+      "id": "table_tennis",
+      "label": "Ping pong",
+      "category": "deportes",
+      "description": "Devuelve una pelota pequeña que rebota sobre una mesa.",
+      "command": "Juega al ping pong",
+      "keywords": [
+        "ping pong",
+        "tenis de mesa"
+      ],
+      "duration": 5.4,
+      "energy": "active",
+      "number": 16
+    },
+    {
+      "id": "bowling",
+      "label": "Tirar los bolos",
+      "category": "deportes",
+      "description": "Rueda una bola y derriba tres bolos.",
+      "command": "Juega a los bolos",
+      "keywords": [
+        "bolos",
+        "bowling"
+      ],
+      "duration": 6.2,
+      "energy": "active",
+      "number": 17
+    },
+    {
+      "id": "golf",
+      "label": "Golpe de golf",
+      "category": "deportes",
+      "description": "Balancea un palo y manda la bola hacia una banderita.",
+      "command": "Juega al golf",
+      "keywords": [
+        "golf",
+        "palo de golf"
+      ],
+      "duration": 6,
+      "energy": "active",
+      "number": 18
+    },
+    {
+      "id": "volleyball",
+      "label": "Voleibol",
+      "category": "deportes",
+      "description": "Salta con las manos arriba para pasar el balón sobre una red.",
+      "command": "Juega al voleibol",
+      "keywords": [
+        "voleibol",
+        "volleyball"
+      ],
+      "duration": 5.2,
+      "energy": "active",
+      "number": 19
+    },
+    {
+      "id": "keepy_uppy",
+      "label": "Toques con el pie",
+      "category": "deportes",
+      "description": "Mantiene la pelota en el aire alternando los pies.",
+      "command": "Da toques a la pelota",
+      "keywords": [
+        "toques con el pie",
+        "domina la pelota"
+      ],
+      "duration": 5.6,
+      "energy": "active",
+      "number": 20
+    },
+    {
+      "id": "jump_rope",
+      "label": "Saltar a la comba",
+      "category": "juegos",
+      "description": "La cuerda gira por encima de la cabeza y pasa bajo los pies.",
+      "command": "Salta a la comba",
+      "keywords": [
+        "comba",
+        "saltar cuerda"
+      ],
+      "duration": 5,
+      "energy": "active",
+      "number": 21
+    },
+    {
+      "id": "hula_hoop",
+      "label": "Aro en la cintura",
+      "category": "juegos",
+      "description": "Hace girar un aro que cambia de inclinación alrededor de la cintura.",
+      "command": "Gira el hula hoop",
+      "keywords": [
+        "hula hoop",
+        "aro en la cintura"
+      ],
+      "duration": 5.6,
+      "energy": "active",
+      "number": 22
+    },
+    {
+      "id": "hopscotch",
+      "label": "Rayuela",
+      "category": "juegos",
+      "description": "Salta a la pata coja siguiendo cuatro casillas en el suelo.",
+      "command": "Juega a la rayuela",
+      "keywords": [
+        "rayuela",
+        "pata coja"
+      ],
+      "duration": 6,
+      "energy": "active",
+      "number": 23
+    },
+    {
+      "id": "pogo_stick",
+      "label": "Saltador de muelle",
+      "category": "juegos",
+      "description": "Comprime un muelle y da pequeños saltos sobre un pogo.",
+      "command": "Salta con el pogo",
+      "keywords": [
+        "pogo",
+        "saltador de muelle"
+      ],
+      "duration": 5.4,
+      "energy": "active",
+      "number": 24
+    },
+    {
+      "id": "skateboard",
+      "label": "Monopatín",
+      "category": "juegos",
+      "description": "Empuja el suelo con un pie y rueda sobre cuatro ruedas mínimas.",
+      "command": "Monta en monopatín",
+      "keywords": [
+        "monopatin",
+        "skateboard",
+        "skate"
+      ],
+      "duration": 6.2,
+      "energy": "active",
+      "number": 25
+    },
+    {
+      "id": "scooter",
+      "label": "Patinete",
+      "category": "juegos",
+      "description": "Sujeta el manillar y toma impulso con el pie trasero.",
+      "command": "Monta en patinete",
+      "keywords": [
+        "patinete",
+        "scooter"
+      ],
+      "duration": 5.8,
+      "energy": "active",
+      "number": 26
+    },
+    {
+      "id": "roller_skates",
+      "label": "Patines",
+      "category": "juegos",
+      "description": "Desliza los pies hacia fuera y vuelve a juntarlos sobre sus ruedas.",
+      "command": "Ponte los patines",
+      "keywords": [
+        "patines",
+        "patinar"
+      ],
+      "duration": 5.8,
+      "energy": "active",
+      "number": 27
+    },
+    {
+      "id": "yo_yo",
+      "label": "Yoyó",
+      "category": "juegos",
+      "description": "El yoyó baja, gira y regresa a su mano.",
+      "command": "Juega con el yoyó",
+      "keywords": [
+        "yoyo",
+        "yo yo"
+      ],
+      "duration": 5.4,
+      "energy": "calm",
+      "number": 28
+    },
+    {
+      "id": "spinning_top",
+      "label": "Peonza",
+      "category": "juegos",
+      "description": "Suelta una peonza, se agacha y observa cómo cabecea al girar.",
+      "command": "Haz girar la peonza",
+      "keywords": [
+        "peonza",
+        "trompo"
+      ],
+      "duration": 6.2,
+      "energy": "calm",
+      "number": 29
+    },
+    {
+      "id": "kite",
+      "label": "Volar una cometa",
+      "category": "juegos",
+      "description": "Sujeta el hilo de una cometa que se balancea en una esquina.",
+      "command": "Vuela una cometa",
+      "keywords": [
+        "cometa",
+        "volantin"
+      ],
+      "duration": 6.6,
+      "energy": "calm",
+      "number": 30
+    },
+    {
+      "id": "drum",
+      "label": "Tocar el tambor",
+      "category": "musica",
+      "description": "Alterna dos baquetas sobre un tambor con patas.",
+      "command": "Toca el tambor",
+      "keywords": [
+        "tambor",
+        "bateria"
+      ],
+      "duration": 5.4,
+      "energy": "active",
+      "number": 31
+    },
+    {
+      "id": "guitar",
+      "label": "Tocar la guitarra",
+      "category": "musica",
+      "description": "Rasguea una guitarra de caja redonda y mástil diagonal.",
+      "command": "Toca la guitarra",
+      "keywords": [
+        "guitarra"
+      ],
+      "duration": 6,
+      "energy": "calm",
+      "number": 32
+    },
+    {
+      "id": "trumpet",
+      "label": "Tocar la trompeta",
+      "category": "musica",
+      "description": "Levanta la trompeta y mueve los dedos mientras salen notas.",
+      "command": "Toca la trompeta",
+      "keywords": [
+        "trompeta"
+      ],
+      "duration": 5.2,
+      "energy": "active",
+      "number": 33
+    },
+    {
+      "id": "flute",
+      "label": "Tocar la flauta",
+      "category": "musica",
+      "description": "Sostiene una flauta horizontal y levanta los dedos uno a uno.",
+      "command": "Toca la flauta",
+      "keywords": [
+        "flauta"
+      ],
+      "duration": 5.8,
+      "energy": "calm",
+      "number": 34
+    },
+    {
+      "id": "piano",
+      "label": "Tocar el piano",
+      "category": "musica",
+      "description": "Se sienta ante un piano vertical y recorre las teclas.",
+      "command": "Toca el piano",
+      "keywords": [
+        "piano",
+        "teclado musical"
+      ],
+      "duration": 6.6,
+      "energy": "calm",
+      "number": 35
+    },
+    {
+      "id": "violin",
+      "label": "Tocar el violín",
+      "category": "musica",
+      "description": "Apoya el violín bajo la barbilla y desliza un arco fino.",
+      "command": "Toca el violín",
+      "keywords": [
+        "violin"
+      ],
+      "duration": 6,
+      "energy": "calm",
+      "number": 36
+    },
+    {
+      "id": "accordion",
+      "label": "Tocar el acordeón",
+      "category": "musica",
+      "description": "Abre y cierra el fuelle entre sus manos.",
+      "command": "Toca el acordeón",
+      "keywords": [
+        "acordeon"
+      ],
+      "duration": 6.2,
+      "energy": "calm",
+      "number": 37
+    },
+    {
+      "id": "maracas",
+      "label": "Agitar las maracas",
+      "category": "musica",
+      "description": "Agita dos maracas a ritmos alternados.",
+      "command": "Agita las maracas",
+      "keywords": [
+        "maracas"
+      ],
+      "duration": 5.2,
+      "energy": "active",
+      "number": 38
+    },
+    {
+      "id": "xylophone",
+      "label": "Tocar el xilófono",
+      "category": "musica",
+      "description": "Golpea láminas de distintos tamaños con dos mazas.",
+      "command": "Toca el xilófono",
+      "keywords": [
+        "xilofono"
+      ],
+      "duration": 5.8,
+      "energy": "active",
+      "number": 39
+    },
+    {
+      "id": "conduct",
+      "label": "Dirigir una orquesta",
+      "category": "musica",
+      "description": "Marca compases amplios con una batuta desde un pequeño podio.",
+      "command": "Dirige la orquesta",
+      "keywords": [
+        "dirige la orquesta",
+        "director de orquesta",
+        "batuta"
+      ],
+      "duration": 6,
+      "energy": "active",
+      "number": 40
+    },
+    {
+      "id": "water_plant",
+      "label": "Regar una planta",
+      "category": "naturaleza",
+      "description": "Inclina una regadera y deja caer tres gotas sobre la maceta.",
+      "command": "Riega la planta",
+      "keywords": [
+        "regar planta",
+        "riega la planta",
+        "regadera"
+      ],
+      "duration": 6,
+      "energy": "calm",
+      "number": 41
+    },
+    {
+      "id": "plant_seed",
+      "label": "Sembrar una semilla",
+      "category": "naturaleza",
+      "description": "Deja una semilla, cubre la tierra y ve salir dos hojas.",
+      "command": "Siembra una semilla",
+      "keywords": [
+        "sembrar",
+        "siembra",
+        "semilla"
+      ],
+      "duration": 7,
+      "energy": "calm",
+      "number": 42
+    },
+    {
+      "id": "smell_flower",
+      "label": "Oler una flor",
+      "category": "naturaleza",
+      "description": "Acerca una flor a la cara y se queda quieto para olerla.",
+      "command": "Huele una flor",
+      "keywords": [
+        "oler una flor",
+        "huele la flor",
+        "huele una flor"
+      ],
+      "duration": 5.4,
+      "energy": "calm",
+      "number": 43
+    },
+    {
+      "id": "catch_butterfly",
+      "label": "Seguir una mariposa",
+      "category": "naturaleza",
+      "description": "Persigue una mariposa con una red, sin llegar a atraparla.",
+      "command": "Sigue a la mariposa",
+      "keywords": [
+        "mariposa",
+        "cazar mariposas"
+      ],
+      "duration": 6.8,
+      "energy": "active",
+      "number": 44
+    },
+    {
+      "id": "feed_bird",
+      "label": "Dar de comer a un pájaro",
+      "category": "naturaleza",
+      "description": "Extiende la mano con migas y un pajarito se posa a picotear.",
+      "command": "Da de comer al pájaro",
+      "keywords": [
+        "alimentar pajaro",
+        "dar de comer al pajaro",
+        "pajarito"
+      ],
+      "duration": 6.6,
+      "energy": "calm",
+      "number": 45
+    },
+    {
+      "id": "fish",
+      "label": "Pescar con una caña",
+      "category": "naturaleza",
+      "description": "Espera junto al agua y levanta un pez pequeño al final.",
+      "command": "Ve a pescar",
+      "keywords": [
+        "pescar",
+        "pesca un pez",
+        "cana de pescar"
+      ],
+      "duration": 7.6,
+      "energy": "calm",
+      "number": 46
+    },
+    {
+      "id": "umbrella",
+      "label": "Abrir el paraguas",
+      "category": "naturaleza",
+      "description": "Despliega un paraguas y se protege de gotas de lluvia.",
+      "command": "Abre el paraguas",
+      "keywords": [
+        "paraguas",
+        "protegerse de la lluvia"
+      ],
+      "duration": 6,
+      "energy": "calm",
+      "number": 47
+    },
+    {
+      "id": "rake_leaves",
+      "label": "Rastrillar las hojas",
+      "category": "naturaleza",
+      "description": "Arrastra un rastrillo y reúne hojas en un pequeño montón.",
+      "command": "Rastrilla las hojas",
+      "keywords": [
+        "rastrillo",
+        "rastrillar",
+        "recoge hojas"
+      ],
+      "duration": 6.4,
+      "energy": "active",
+      "number": 48
+    },
+    {
+      "id": "build_snowman",
+      "label": "Hacer un muñeco de nieve",
+      "category": "naturaleza",
+      "description": "Acomoda la cabeza del muñeco y le coloca una nariz y dos brazos.",
+      "command": "Haz un muñeco de nieve",
+      "keywords": [
+        "muneco de nieve",
+        "hacer un muneco"
+      ],
+      "duration": 7,
+      "energy": "active",
+      "number": 49
+    },
+    {
+      "id": "watch_stars",
+      "label": "Mirar las estrellas",
+      "category": "naturaleza",
+      "description": "Mira hacia arriba mientras titilan estrellas y cruza una fugaz.",
+      "command": "Mira las estrellas",
+      "keywords": [
+        "estrellas",
+        "estrella fugaz"
+      ],
+      "duration": 7.2,
+      "energy": "calm",
+      "number": 50
+    },
+    {
+      "id": "clean_window",
+      "label": "Limpiar los cristales",
+      "category": "casa",
+      "description": "Limpia el cristal con un paño; las manchas desaparecen y el marco brilla.",
+      "command": "Limpia los cristales",
+      "keywords": [
+        "limpia los cristales",
+        "limpiar los cristales",
+        "limpia cristales",
+        "limpiar cristales",
+        "limpia la ventana",
+        "limpiar la ventana",
+        "limpia ventanas",
+        "limpiar ventanas"
+      ],
+      "duration": 6,
+      "energy": "active",
+      "number": 51
+    },
+    {
+      "id": "sweep",
+      "label": "Barrer el suelo",
+      "category": "casa",
+      "description": "Junta pequeñas motas con una escoba de cerdas anchas.",
+      "command": "Barre el suelo",
+      "keywords": [
+        "barre el suelo",
+        "barrer el suelo",
+        "usa la escoba"
+      ],
+      "duration": 5.5,
+      "energy": "active",
+      "number": 52
+    },
+    {
+      "id": "mop",
+      "label": "Pasar la fregona",
+      "category": "casa",
+      "description": "Moja la fregona en un cubo y la desliza por el suelo.",
+      "command": "Pasa la fregona",
+      "keywords": [
+        "pasa la fregona",
+        "pasar la fregona",
+        "friega con fregona"
+      ],
+      "duration": 6,
+      "energy": "active",
+      "number": 53
+    },
+    {
+      "id": "vacuum",
+      "label": "Pasar la aspiradora",
+      "category": "casa",
+      "description": "Empuja una boquilla mientras la aspiradora rueda detrás.",
+      "command": "Pasa la aspiradora",
+      "keywords": [
+        "pasa la aspiradora",
+        "pasar la aspiradora",
+        "aspira el suelo"
+      ],
+      "duration": 6,
+      "energy": "active",
+      "number": 54
+    },
+    {
+      "id": "dust",
+      "label": "Quitar el polvo",
+      "category": "casa",
+      "description": "Pasa un plumero por una balda y levanta una nube de polvo.",
+      "command": "Quita el polvo",
+      "keywords": [
+        "quita el polvo",
+        "quitar el polvo",
+        "usa el plumero"
+      ],
+      "duration": 5,
+      "energy": "active",
+      "number": 55
+    },
+    {
+      "id": "scrub_floor",
+      "label": "Frotar el suelo",
+      "category": "casa",
+      "description": "Se arrodilla y frota una mancha con un cepillo corto.",
+      "command": "Frota el suelo",
+      "keywords": [
+        "frota el suelo",
+        "frotar el suelo",
+        "limpia la mancha del suelo"
+      ],
+      "duration": 6,
+      "energy": "active",
+      "number": 56
+    },
+    {
+      "id": "wash_dishes",
+      "label": "Lavar los platos",
+      "category": "casa",
+      "description": "Gira un plato bajo el grifo y lo deja limpio en el escurridor.",
+      "command": "Lava los platos",
+      "keywords": [
+        "lava los platos",
+        "lavar los platos",
+        "friega los platos"
+      ],
+      "duration": 6,
+      "energy": "active",
+      "number": 57
+    },
+    {
+      "id": "hang_laundry",
+      "label": "Tender la ropa",
+      "category": "casa",
+      "description": "Levanta una camiseta y la sujeta a un tendedero con dos pinzas.",
+      "command": "Tiende la ropa",
+      "keywords": [
+        "tiende la ropa",
+        "tender la ropa",
+        "cuelga la ropa"
+      ],
+      "duration": 6,
+      "energy": "active",
+      "number": 58
+    },
+    {
+      "id": "fold_laundry",
+      "label": "Doblar una camiseta",
+      "category": "casa",
+      "description": "Dobla mangas y cuerpo hasta dejar un pequeño rectángulo sobre la mesa.",
+      "command": "Dobla la ropa",
+      "keywords": [
+        "dobla la ropa",
+        "doblar la ropa",
+        "dobla una camiseta",
+        "doblar una camiseta"
+      ],
+      "duration": 5,
+      "energy": "calm",
+      "number": 59
+    },
+    {
+      "id": "paint_wall",
+      "label": "Pintar una pared",
+      "category": "casa",
+      "description": "Sube y baja un rodillo dejando franjas de pintura en una pared.",
+      "command": "Pinta la pared",
+      "keywords": [
+        "pinta la pared",
+        "pintar la pared",
+        "usa el rodillo",
+        "pintar una pared"
+      ],
+      "duration": 6,
+      "energy": "active",
+      "number": 60
+    },
+    {
+      "id": "hammer",
+      "label": "Clavar un clavo",
+      "category": "taller",
+      "description": "Golpea un clavo con un martillo hasta hundirlo en una tabla.",
+      "command": "Clava un clavo",
+      "keywords": [
+        "clava un clavo",
+        "clavar un clavo",
+        "usa el martillo"
+      ],
+      "duration": 5,
+      "energy": "active",
+      "number": 61
+    },
+    {
+      "id": "saw",
+      "label": "Serrar una tabla",
+      "category": "taller",
+      "description": "Mueve una sierra dentada sobre una tabla y deja caer el extremo.",
+      "command": "Sierra una tabla",
+      "keywords": [
+        "sierra una tabla",
+        "serrar una tabla",
+        "usa la sierra"
+      ],
+      "duration": 6,
+      "energy": "active",
+      "number": 62
+    },
+    {
+      "id": "drill",
+      "label": "Taladrar la pared",
+      "category": "taller",
+      "description": "Apoya un taladro en la pared; salen pequeñas virutas del agujero.",
+      "command": "Taladra la pared",
+      "keywords": [
+        "taladra la pared",
+        "taladrar la pared",
+        "usa el taladro"
+      ],
+      "duration": 5,
+      "energy": "active",
+      "number": 63
+    },
+    {
+      "id": "tighten_screw",
+      "label": "Apretar un tornillo",
+      "category": "taller",
+      "description": "Gira un destornillador sobre el tornillo de una caja.",
+      "command": "Aprieta un tornillo",
+      "keywords": [
+        "aprieta un tornillo",
+        "apretar un tornillo",
+        "usa el destornillador"
+      ],
+      "duration": 5,
+      "energy": "calm",
+      "number": 64
+    },
+    {
+      "id": "stack_boxes",
+      "label": "Apilar cajas",
+      "category": "taller",
+      "description": "Levanta una caja y la coloca encima de otras dos.",
+      "command": "Apila las cajas",
+      "keywords": [
+        "apila las cajas",
+        "apilar cajas",
+        "apila cajas"
+      ],
+      "duration": 6,
+      "energy": "active",
+      "number": 65
+    },
+    {
+      "id": "push_box",
+      "label": "Empujar una caja",
+      "category": "taller",
+      "description": "Se inclina y empuja una caja pesada de un lado al otro.",
+      "command": "Empuja la caja",
+      "keywords": [
+        "empuja la caja",
+        "empujar una caja",
+        "empuja una caja"
+      ],
+      "duration": 6,
+      "energy": "active",
+      "number": 66
+    },
+    {
+      "id": "pull_cart",
+      "label": "Tirar de una carretilla",
+      "category": "taller",
+      "description": "Arrastra un pequeño carrito cargado con una caja.",
+      "command": "Tira del carrito",
+      "keywords": [
+        "tira del carrito",
+        "tirar del carrito",
+        "arrastra el carrito",
+        "tirar de una carretilla"
+      ],
+      "duration": 6,
+      "energy": "active",
+      "number": 67
+    },
+    {
+      "id": "measure_wall",
+      "label": "Medir la pared",
+      "category": "taller",
+      "description": "Extiende una cinta métrica, consulta las marcas y la recoge.",
+      "command": "Mide la pared",
+      "keywords": [
+        "mide la pared",
+        "medir la pared",
+        "usa la cinta metrica"
+      ],
+      "duration": 5,
+      "energy": "calm",
+      "number": 68
+    },
+    {
+      "id": "build_bricks",
+      "label": "Construir con ladrillos",
+      "category": "taller",
+      "description": "Coloca ladrillos alternados hasta construir un pequeño muro.",
+      "command": "Construye un muro",
+      "keywords": [
+        "construye un muro",
+        "construir un muro",
+        "pon ladrillos",
+        "construir con ladrillos"
+      ],
+      "duration": 7,
+      "energy": "active",
+      "number": 69
+    },
+    {
+      "id": "change_bulb",
+      "label": "Cambiar una bombilla",
+      "category": "taller",
+      "description": "Se sube a un taburete y enrosca una bombilla que empieza a brillar.",
+      "command": "Cambia la bombilla",
+      "keywords": [
+        "cambia la bombilla",
+        "cambiar la bombilla",
+        "pon una bombilla",
+        "cambiar una bombilla"
+      ],
+      "duration": 6,
+      "energy": "active",
+      "number": 70
+    },
+    {
+      "id": "brush_teeth",
+      "label": "Cepillarse los dientes",
+      "category": "rutina",
+      "description": "Mueve el cepillo frente a la boca y aparecen dos burbujas de espuma.",
+      "command": "Cepíllate los dientes",
+      "keywords": [
+        "cepillate los dientes",
+        "cepillarse los dientes",
+        "lavate los dientes",
+        "cepíllate los dientes"
+      ],
+      "duration": 5,
+      "energy": "calm",
+      "number": 71
+    },
+    {
+      "id": "wash_face",
+      "label": "Lavarse la cara",
+      "category": "rutina",
+      "description": "Recoge agua de un lavabo y se la lleva a la cara.",
+      "command": "Lávate la cara",
+      "keywords": [
+        "lavate la cara",
+        "lavarse la cara",
+        "lava tu cara",
+        "lávate la cara"
+      ],
+      "duration": 5.5,
+      "energy": "calm",
+      "number": 72
+    },
+    {
+      "id": "comb_hair",
+      "label": "Peinarse",
+      "category": "rutina",
+      "description": "Pasa un pequeño peine sobre la cabeza y recoloca un mechón rebelde.",
+      "command": "Péinate",
+      "keywords": [
+        "peinate",
+        "peinarse",
+        "usa el peine",
+        "péinate"
+      ],
+      "duration": 5,
+      "energy": "calm",
+      "number": 73
+    },
+    {
+      "id": "drink_water",
+      "label": "Beber agua",
+      "category": "rutina",
+      "description": "Levanta un vaso, bebe un sorbo y lo deja de nuevo en la mesa.",
+      "command": "Bebe agua",
+      "keywords": [
+        "bebe agua",
+        "beber agua",
+        "toma agua"
+      ],
+      "duration": 4.5,
+      "energy": "calm",
+      "number": 74
+    },
+    {
+      "id": "eat_apple",
+      "label": "Comer una manzana",
+      "category": "rutina",
+      "description": "Acerca una manzana a la boca y la va convirtiendo en un corazón.",
+      "command": "Come una manzana",
+      "keywords": [
+        "come una manzana",
+        "comer una manzana",
+        "come manzana"
+      ],
+      "duration": 5.5,
+      "energy": "calm",
+      "number": 75
+    },
+    {
+      "id": "cook_pan",
+      "label": "Cocinar en una sartén",
+      "category": "rutina",
+      "description": "Sacude la sartén y voltea una tortita en una pequeña parábola.",
+      "command": "Cocina en la sartén",
+      "keywords": [
+        "cocina en la sarten",
+        "cocinar en una sarten",
+        "voltea una tortita",
+        "cocinar en una sartén",
+        "cocina en la sartén"
+      ],
+      "duration": 6,
+      "energy": "active",
+      "number": 76
+    },
+    {
+      "id": "stir_soup",
+      "label": "Remover una sopa",
+      "category": "rutina",
+      "description": "Remueve una olla humeante con una cuchara de madera.",
+      "command": "Remueve la sopa",
+      "keywords": [
+        "remueve la sopa",
+        "remover la sopa",
+        "cocina sopa",
+        "remover una sopa"
+      ],
+      "duration": 5.5,
+      "energy": "calm",
+      "number": 77
+    },
+    {
+      "id": "make_coffee",
+      "label": "Preparar café",
+      "category": "rutina",
+      "description": "Inclina una cafetera y llena una taza con un hilo de café.",
+      "command": "Prepara café",
+      "keywords": [
+        "prepara cafe",
+        "preparar cafe",
+        "haz cafe",
+        "preparar café",
+        "prepara café"
+      ],
+      "duration": 5.5,
+      "energy": "calm",
+      "number": 78
+    },
+    {
+      "id": "read_book",
+      "label": "Leer un libro",
+      "category": "rutina",
+      "description": "Se sienta con un libro abierto y pasa las páginas lentamente.",
+      "command": "Lee un libro",
+      "keywords": [
+        "lee un libro",
+        "leer un libro",
+        "ponte a leer"
+      ],
+      "duration": 7,
+      "energy": "calm",
+      "number": 79
+    },
+    {
+      "id": "write_letter",
+      "label": "Escribir una carta",
+      "category": "rutina",
+      "description": "Escribe varias líneas sobre una hoja y firma al final.",
+      "command": "Escribe una carta",
+      "keywords": [
+        "escribe una carta",
+        "escribir una carta",
+        "escribe una nota"
+      ],
+      "duration": 6,
+      "energy": "calm",
+      "number": 80
+    },
+    {
+      "id": "magnifying_glass",
+      "label": "Explorar con una lupa",
+      "category": "curiosidad",
+      "description": "Sigue con una lupa a un pequeño insecto que recorre el suelo.",
+      "command": "Explora con la lupa",
+      "keywords": [
+        "explora con la lupa",
+        "usa una lupa",
+        "mira con la lupa",
+        "explorar con una lupa"
+      ],
+      "duration": 6,
+      "energy": "calm",
+      "number": 81
+    },
+    {
+      "id": "telescope",
+      "label": "Mirar por un telescopio",
+      "category": "curiosidad",
+      "description": "Inclina un telescopio sobre su trípode para observar una estrella.",
+      "command": "Mira por el telescopio",
+      "keywords": [
+        "mira por el telescopio",
+        "usa el telescopio",
+        "observa las estrellas",
+        "mirar por un telescopio"
+      ],
+      "duration": 6.5,
+      "energy": "calm",
+      "number": 82
+    },
+    {
+      "id": "binoculars",
+      "label": "Mirar con prismáticos",
+      "category": "curiosidad",
+      "description": "Se lleva los prismáticos a los ojos y recorre el horizonte.",
+      "command": "Mira con prismáticos",
+      "keywords": [
+        "mira con prismaticos",
+        "usa los prismaticos",
+        "observa con prismaticos",
+        "mirar con prismáticos",
+        "mira con prismáticos"
+      ],
+      "duration": 5,
+      "energy": "calm",
+      "number": 83
+    },
+    {
+      "id": "camera",
+      "label": "Hacer una foto",
+      "category": "curiosidad",
+      "description": "Levanta una cámara, encuadra y dispara un destello de flash.",
+      "command": "Haz una foto",
+      "keywords": [
+        "haz una foto",
+        "hacer una foto",
+        "saca una foto"
+      ],
+      "duration": 4.5,
+      "energy": "calm",
+      "number": 84
+    },
+    {
+      "id": "open_gift",
+      "label": "Abrir un regalo",
+      "category": "curiosidad",
+      "description": "Levanta la tapa de un regalo y descubre una estrella dentro.",
+      "command": "Abre el regalo",
+      "keywords": [
+        "abre el regalo",
+        "abrir un regalo",
+        "abre un regalo"
+      ],
+      "duration": 6,
+      "energy": "calm",
+      "number": 85
+    },
+    {
+      "id": "blow_bubbles",
+      "label": "Soplar burbujas",
+      "category": "curiosidad",
+      "description": "Sopla por un aro y las pompas suben hasta estallar.",
+      "command": "Sopla burbujas",
+      "keywords": [
+        "sopla burbujas",
+        "soplar burbujas",
+        "haz pompas"
+      ],
+      "duration": 6,
+      "energy": "calm",
+      "number": 86
+    },
+    {
+      "id": "paper_plane",
+      "label": "Lanzar un avión de papel",
+      "category": "curiosidad",
+      "description": "Lanza un avión de papel que cruza el aire y aterriza en el otro extremo.",
+      "command": "Lanza un avión de papel",
+      "keywords": [
+        "lanza un avion de papel",
+        "lanzar un avion de papel",
+        "vuela un avion de papel",
+        "lanzar un avión de papel",
+        "lanza un avión de papel"
+      ],
+      "duration": 5.5,
+      "energy": "active",
+      "number": 87
+    },
+    {
+      "id": "fold_origami",
+      "label": "Hacer una figura de papel",
+      "category": "curiosidad",
+      "description": "Dobla una hoja sobre la mesa hasta convertirla en un barquito.",
+      "command": "Haz un barco de papel",
+      "keywords": [
+        "haz un barco de papel",
+        "hacer origami",
+        "dobla un barco de papel",
+        "hacer una figura de papel"
+      ],
+      "duration": 7,
+      "energy": "calm",
+      "number": 88
+    },
+    {
+      "id": "dominoes",
+      "label": "Derribar fichas de dominó",
+      "category": "curiosidad",
+      "description": "Empuja la primera ficha y la fila cae en cadena.",
+      "command": "Derriba el dominó",
+      "keywords": [
+        "derriba el domino",
+        "juega al domino",
+        "tira las fichas de domino",
+        "derribar fichas de dominó",
+        "derriba el dominó"
+      ],
+      "duration": 5.5,
+      "energy": "calm",
+      "number": 89
+    },
+    {
+      "id": "solve_puzzle",
+      "label": "Completar un rompecabezas",
+      "category": "curiosidad",
+      "description": "Prueba una pieza y la encaja en el único hueco del tablero.",
+      "command": "Completa el rompecabezas",
+      "keywords": [
+        "completa el rompecabezas",
+        "resuelve el puzle",
+        "resuelve el puzzle",
+        "completar un rompecabezas"
+      ],
+      "duration": 6,
+      "energy": "calm",
+      "number": 90
+    },
+    {
+      "id": "magic_hat",
+      "label": "Sacar una estrella del sombrero",
+      "category": "fantasia",
+      "description": "Mete la mano en un sombrero y extrae una estrella imposible.",
+      "command": "Haz magia con el sombrero",
+      "keywords": [
+        "haz magia con el sombrero",
+        "saca una estrella del sombrero",
+        "usa el sombrero magico",
+        "sacar una estrella del sombrero"
+      ],
+      "duration": 6,
+      "energy": "active",
+      "number": 91
+    },
+    {
+      "id": "float_ball",
+      "label": "Hacer levitar una pelota",
+      "category": "fantasia",
+      "description": "Con las manos extendidas hace subir y bajar una pelota sin tocarla.",
+      "command": "Haz levitar la pelota",
+      "keywords": [
+        "haz levitar la pelota",
+        "levita una pelota",
+        "hace flotar una pelota",
+        "hacer levitar una pelota"
+      ],
+      "duration": 6,
+      "energy": "calm",
+      "number": 92
+    },
+    {
+      "id": "robot_dance",
+      "label": "Bailar como un robot",
+      "category": "fantasia",
+      "description": "Encadena codos en ángulo recto y pasos rígidos como un pequeño robot.",
+      "command": "Baila como un robot",
+      "keywords": [
+        "baila como un robot",
+        "baile robot",
+        "haz el robot",
+        "bailar como un robot"
+      ],
+      "duration": 6,
+      "energy": "active",
+      "number": 93
+    },
+    {
+      "id": "moonwalk",
+      "label": "Deslizarse hacia atrás",
+      "category": "fantasia",
+      "description": "Avanza de espaldas con un pie plano y el otro apoyado en la punta.",
+      "command": "Haz el moonwalk",
+      "keywords": [
+        "haz el moonwalk",
+        "deslizate hacia atras",
+        "baila hacia atras",
+        "deslizarse hacia atrás"
+      ],
+      "duration": 6,
+      "energy": "active",
+      "number": 94
+    },
+    {
+      "id": "shadow_puppet",
+      "label": "Hacer sombras con las manos",
+      "category": "fantasia",
+      "description": "Forma un conejo con las manos frente a una lámpara y una pantalla.",
+      "command": "Haz sombras con las manos",
+      "keywords": [
+        "haz sombras con las manos",
+        "haz una sombra de conejo",
+        "juega con las sombras",
+        "hacer sombras con las manos"
+      ],
+      "duration": 6,
+      "energy": "calm",
+      "number": 95
+    },
+    {
+      "id": "balance_plate",
+      "label": "Equilibrar un plato",
+      "category": "fantasia",
+      "description": "Mantiene un plato girando en la punta de un palo y corrige su balanceo.",
+      "command": "Equilibra un plato",
+      "keywords": [
+        "equilibra un plato",
+        "gira un plato",
+        "haz girar un plato",
+        "equilibrar un plato"
+      ],
+      "duration": 6,
+      "energy": "active",
+      "number": 96
+    },
+    {
+      "id": "balance_feather",
+      "label": "Equilibrar una pluma",
+      "category": "fantasia",
+      "description": "Sopla suavemente para mantener una pluma flotando sobre su nariz.",
+      "command": "Equilibra una pluma",
+      "keywords": [
+        "equilibra una pluma",
+        "sopla una pluma",
+        "mantiene una pluma en el aire",
+        "equilibrar una pluma"
+      ],
+      "duration": 6,
+      "energy": "calm",
+      "number": 97
+    },
+    {
+      "id": "soap_slip",
+      "label": "Resbalar con jabón",
+      "category": "fantasia",
+      "description": "Pisa una pastilla de jabón, abre los brazos y acaba sentado sin hacerse daño.",
+      "command": "Resbala con jabón",
+      "keywords": [
+        "resbala con jabon",
+        "resbalar con jabon",
+        "pisa el jabon",
+        "resbalar con jabón",
+        "resbala con jabón"
+      ],
+      "duration": 5,
+      "energy": "active",
+      "number": 98
+    },
+    {
+      "id": "hide_box",
+      "label": "Esconderse en una caja",
+      "category": "fantasia",
+      "description": "Se agacha detrás de una caja; después asoman la cabeza y una mano.",
+      "command": "Escóndete en la caja",
+      "keywords": [
+        "escondete en la caja",
+        "esconderse en una caja",
+        "juega a esconderte",
+        "escóndete en la caja"
+      ],
+      "duration": 6,
+      "energy": "calm",
+      "number": 99
+    },
+    {
+      "id": "celebrate_confetti",
+      "label": "Celebrar con confeti",
+      "category": "fantasia",
+      "description": "Salta con los brazos en alto mientras cae una pequeña lluvia de confeti.",
+      "command": "Celebra con confeti",
+      "keywords": [
+        "celebra con confeti",
+        "celebrar con confeti",
+        "lanza confeti"
+      ],
+      "duration": 6,
+      "energy": "active",
+      "number": 100
+    }
+  ]
+}

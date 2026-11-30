@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src http://127.0.0.1:11434; base-uri 'none'; form-action 'none'">
+  <title>Sonda · Conversación en Glyph</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="preview.css">
+  <script src="guide-core.js" defer></script>
+  <script src="preview.js" defer></script>
+</head>
+<body>
+  <main>
+    <a class="back" href="../index.html">Volver a Stick</a>
+    <h1>Una luz al otro lado.</h1>
+    <p class="intro">Una onda de luz que acompaña tu voz.</p>
+    <figure>
+      <canvas id="matrix" width="312" height="312" role="img" aria-label="Onda musical en reposo en una matriz de 13 por 13"></canvas>
+      <figcaption id="state-label" role="status">Aquí estoy</figcaption>
+    </figure>
+    <button id="demo" class="wave-demo" type="button" aria-pressed="false">Probar la onda</button>
+    <div class="conversation">
+      <p id="provider-status" class="small" role="status">Comprobando el modelo local…</p>
+      <div id="conversation" role="log" aria-label="Conversación" aria-live="polite"><p class="empty">Cuéntame qué quieres hacer. Iremos paso a paso.</p></div>
+      <form id="chat-form">
+        <label class="sr-only" for="message">Tu mensaje</label>
+        <input id="message" name="message" maxlength="800" placeholder="¿Por dónde empezamos?" autocomplete="off" required>
+        <button id="send" type="submit">Enviar</button>
+      </form>
+      <div class="voice-tools">
+        <button id="microphone" type="button">Usar micrófono</button>
+        <button id="stop" type="button" disabled>Detener</button>
+        <label><input id="voice" type="checkbox"> Responder en voz</label>
+      </div>
+      <p id="audio-status" class="small" role="status">El micrófono se activa solo al pulsar. También puedes escribir.</p>
+    </div>
+    <details>
+      <summary>Explorar la luz</summary>
+      <p class="small">Estos botones simulan estados. No activan el micrófono.</p>
+      <div class="actions" aria-label="Simular estado">
+        <button data-state="idle" aria-pressed="true" type="button">Reposo</button>
+        <button data-state="listening" aria-pressed="false" type="button">Escuchar</button>
+        <button data-state="thinking" aria-pressed="false" type="button">Pensar</button>
+        <button data-state="speaking" aria-pressed="false" type="button">Responder</button>
+      </div>
+      <div class="tools"><button id="pause" type="button" aria-pressed="false">Pausar luz</button><button id="grid" type="button" aria-pressed="false">Ver cuadrícula</button><button id="clear" type="button">Borrar conversación</button></div>
+      <p class="small">13 × 13 · 137 luces. Siete barras siguen las frecuencias del micrófono; durante la respuesta, el ritmo es aproximado.</p>
+    </details>
+    <details>
+      <summary>Qué funciona en esta prueba</summary>
+      <div class="instructions">
+        <p>Conversación con un modelo de este ordenador. Los mensajes van solo a Ollama local y no se guardan al cerrar.</p>
+        <p>La voz utiliza una voz española instalada. El micrófono mueve la luz; el dictado se habilita únicamente si el navegador ya dispone de reconocimiento local en español.</p>
+        <p>Esto es una simulación visual: todavía no enciende el Glyph del teléfono. La integración de conversación continua y voz en Android queda por probar. Stick conserva su cuadrado original.</p>
+      </div>
+    </details>
+  </main>
+</body>
+</html>

@@ -1,0 +1,32 @@
+[
+  {
+    "file": "sheet.png",
+    "sourceName": "LCD Handhelds - Cube World - Miscellaneous - Stickman (Normal) (2).png",
+    "sha256": "f8939f46f5466e174b904880e8cd536691572df0354c727d08a60e64609a6560",
+    "bytes": 20615
+  },
+  {
+    "file": "scratch-head.gif",
+    "sourceName": "LCD Handhelds - Cube World - Stickman (Normal) - Scratch Head (1).gif",
+    "sha256": "e4699265fd87a442048eb8ae755d2e27d1df7a08d4d68d999ce342f73ff6c849",
+    "bytes": 22017
+  },
+  {
+    "file": "wake-up.gif",
+    "sourceName": "LCD Handhelds - Cube World - Stickman (Normal) - Wake up.gif",
+    "sha256": "da539b3e21a9768cae73f317433821d3afd5d2800f74bb7338962b3cc020723a",
+    "bytes": 33015
+  },
+  {
+    "file": "stretch.gif",
+    "sourceName": "LCD Handhelds - Cube World - Stickman (Normal) - Stretch.gif",
+    "sha256": "d2e2808bdf4fe0f6967395e6891aeb136ba498e1855c6b058af449d89aa582d0",
+    "bytes": 14812
+  },
+  {
+    "file": "sleep.gif",
+    "sourceName": "LCD Handhelds - Cube World - Stickman (Normal) - Sleep.gif",
+    "sha256": "f2943f0224c47bcf71223bc245c7411414e155c01ff44526653fac8c97b07488",
+    "bytes": 35544
+  }
+]

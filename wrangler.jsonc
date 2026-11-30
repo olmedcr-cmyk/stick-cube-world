@@ -1,0 +1,12 @@
+{
+  // Stick reactivo en Cloudflare Workers. Antes de publicar: node tools/build_worker_site.mjs
+  "name": "stick",
+  "main": "worker/index.mjs",
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": "./dist-site", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  "durable_objects": { "bindings": [{ "name": "USAGE", "class_name": "Usage" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Usage"] }],
+  // Las claves van como secretos: wrangler secret put ANTHROPIC_API_KEY / ELEVENLABS_API_KEY
+  "vars": { "STICK_DAILY_LIMIT": "100", "CLAUDE_MODEL": "claude-opus-5-5" },
+  "observability": { "enabled": true }
+}

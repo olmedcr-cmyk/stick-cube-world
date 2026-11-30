@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-09",
+  "request": "Una onda más musical",
+  "visual": "Siete barras independientes, simetría vertical, matriz 13x13/137 luces",
+  "tests": {
+    "command": "node --test tests/glyph-guide.test.cjs tests/glyph-guide-lifecycle.test.cjs",
+    "passed": 10
+  },
+  "validation": {
+    "javascriptSyntax": true,
+    "desktopPreview": true,
+    "mobileCss": "iframe 360x680",
+    "microphoneReal": false,
+    "glyphHardware": false,
+    "speechRhythm": "aproximado, no captura audio sintetizado"
+  },
+  "screenshots": [
+    "wave-desktop.png",
+    "wave-mobile.png"
+  ],
+  "androidChanged": false,
+  "independentReview": {
+    "disposition": "ship",
+    "scope": "Capturas desktop/móvil y código; sin audio real ni hardware"
+  }
+}

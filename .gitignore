@@ -1,0 +1,18 @@
+# Claves y secretos
+.env
+.env.*
+!.env.example
+.dev.vars
+
+# Generado
+dist-site/
+.wrangler/
+server/.usage.json
+node_modules/
+__pycache__/
+*.pyc
+
+# Herramientas locales
+.superpowers/
+.claude/
+.DS_Store

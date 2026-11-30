@@ -1,0 +1,82 @@
+{
+  "date": "2026-11-05",
+  "ok": true,
+  "browser": "Chrome real",
+  "checks": [
+    "un solo cuadrado centrado, conversación y detalle cerrados al abrir",
+    "la primera decisión usa el modelo local real por CORS, sin simular respuestas",
+    "Háblale abre el campo con foco, ejecuta una petición y Escape lo cierra",
+    "el paseo mueve al personaje y alterna pies apoyados; pausa congela píxeles",
+    "sin IA local sigue eligiendo actividades y respeta la orden manual durante doce segundos",
+    "la persiana tapa los sesenta y cuatro píxeles del cuadrado y se puede abrir",
+    "una petición de parar detiene la autonomía y Reanudar vuelve a activarla",
+    "la portada permanece cuadrada y centrada en cuatro anchos, con controles utilizables",
+    "el estado propio persiste sin guardar mensajes y el respaldo antiguo queda intacto",
+    "volver del archivo de vecinos deja el cerebro activo, también si el navegador restaura la página",
+    "migra a Stick desde la pareja y recupera el legado si el nuevo JSON está dañado",
+    "movimiento reducido inicia en pausa y no cambia los píxeles por sí solo",
+    "los fotogramas originales y las cien escenas conservan sus fuentes",
+    "Chrome no presenta errores JavaScript"
+  ],
+  "failures": [],
+  "errors": [],
+  "captures": [
+    "daily-desktop.png",
+    "daily-walk.png",
+    "daily-mobile.png"
+  ],
+  "localModel": {
+    "model": "qwen3:0.6b",
+    "source": "local-llm",
+    "decision": {
+      "time": 2.3998999999999966,
+      "period": "day",
+      "action": "motion"
+    },
+    "requests": 1,
+    "realHttp": true,
+    "roomOffered": 6
+  },
+  "layouts": [
+    {
+      "width": 320,
+      "height": 844,
+      "side": 280,
+      "ratio": 1,
+      "cx": 160,
+      "cy": 422,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "side": 320,
+      "ratio": 1,
+      "cx": 195,
+      "cy": 422,
+      "overflow": false
+    },
+    {
+      "width": 793,
+      "height": 1000,
+      "side": 384,
+      "ratio": 1,
+      "cx": 396.5,
+      "cy": 500,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "side": 384,
+      "ratio": 1,
+      "cx": 720,
+      "cy": 500,
+      "overflow": false
+    }
+  ],
+  "backNavigation": {
+    "restoredFromCache": false,
+    "active": true
+  }
+}

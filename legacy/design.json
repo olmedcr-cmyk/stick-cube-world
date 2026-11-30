@@ -1,0 +1,398 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-10-26T16:44:18Z",
+  "title": "Design System: Cube World · Stickman",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Fondo de sobremesa",
+        "tonalRamp": [
+          "oklch(15.00% 0.0163 118.13)",
+          "oklch(26.43% 0.0163 118.13)",
+          "oklch(37.86% 0.0163 118.13)",
+          "oklch(49.29% 0.0163 118.13)",
+          "oklch(60.71% 0.0163 118.13)",
+          "oklch(72.14% 0.0163 118.13)",
+          "oklch(83.57% 0.0163 118.13)",
+          "oklch(95.00% 0.0163 118.13)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Tinta de interfaz",
+        "tonalRamp": [
+          "oklch(15.00% 0.0205 147.89)",
+          "oklch(26.43% 0.0205 147.89)",
+          "oklch(37.86% 0.0205 147.89)",
+          "oklch(49.29% 0.0205 147.89)",
+          "oklch(60.71% 0.0205 147.89)",
+          "oklch(72.14% 0.0205 147.89)",
+          "oklch(83.57% 0.0205 147.89)",
+          "oklch(95.00% 0.0205 147.89)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Texto secundario",
+        "tonalRamp": [
+          "oklch(15.00% 0.0236 138.46)",
+          "oklch(26.43% 0.0236 138.46)",
+          "oklch(37.86% 0.0236 138.46)",
+          "oklch(49.29% 0.0236 138.46)",
+          "oklch(60.71% 0.0236 138.46)",
+          "oklch(72.14% 0.0236 138.46)",
+          "oklch(83.57% 0.0236 138.46)",
+          "oklch(95.00% 0.0236 138.46)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Separador",
+        "tonalRamp": [
+          "oklch(15.00% 0.0244 125.25)",
+          "oklch(26.43% 0.0244 125.25)",
+          "oklch(37.86% 0.0244 125.25)",
+          "oklch(49.29% 0.0244 125.25)",
+          "oklch(60.71% 0.0244 125.25)",
+          "oklch(72.14% 0.0244 125.25)",
+          "oklch(83.57% 0.0244 125.25)",
+          "oklch(95.00% 0.0244 125.25)"
+        ]
+      },
+      "lcd": {
+        "role": "neutral",
+        "displayName": "LCD",
+        "tonalRamp": [
+          "oklch(15.00% 0.0399 126.90)",
+          "oklch(26.43% 0.0399 126.90)",
+          "oklch(37.86% 0.0399 126.90)",
+          "oklch(49.29% 0.0399 126.90)",
+          "oklch(60.71% 0.0399 126.90)",
+          "oklch(72.14% 0.0399 126.90)",
+          "oklch(83.57% 0.0399 126.90)",
+          "oklch(95.00% 0.0399 126.90)"
+        ]
+      },
+      "red": {
+        "role": "primary",
+        "displayName": "Rojo de carcasa",
+        "tonalRamp": [
+          "oklch(15.00% 0.1658 24.92)",
+          "oklch(26.43% 0.1658 24.92)",
+          "oklch(37.86% 0.1658 24.92)",
+          "oklch(49.29% 0.1658 24.92)",
+          "oklch(60.71% 0.1658 24.92)",
+          "oklch(72.14% 0.1658 24.92)",
+          "oklch(83.57% 0.1658 24.92)",
+          "oklch(95.00% 0.1658 24.92)"
+        ]
+      },
+      "orange": {
+        "role": "secondary",
+        "displayName": "Naranja de carcasa",
+        "tonalRamp": [
+          "oklch(15.00% 0.1481 60.98)",
+          "oklch(26.43% 0.1481 60.98)",
+          "oklch(37.86% 0.1481 60.98)",
+          "oklch(49.29% 0.1481 60.98)",
+          "oklch(60.71% 0.1481 60.98)",
+          "oklch(72.14% 0.1481 60.98)",
+          "oklch(83.57% 0.1481 60.98)",
+          "oklch(95.00% 0.1481 60.98)"
+        ]
+      },
+      "focus": {
+        "role": "neutral",
+        "displayName": "Foco",
+        "tonalRamp": [
+          "oklch(15.00% 0.0711 234.90)",
+          "oklch(26.43% 0.0711 234.90)",
+          "oklch(37.86% 0.0711 234.90)",
+          "oklch(49.29% 0.0711 234.90)",
+          "oklch(60.71% 0.0711 234.90)",
+          "oklch(72.14% 0.0711 234.90)",
+          "oklch(83.57% 0.0711 234.90)",
+          "oklch(95.00% 0.0711 234.90)"
+        ]
+      },
+      "control-border": {
+        "role": "neutral",
+        "displayName": "Contorno de control",
+        "tonalRamp": [
+          "oklch(15.00% 0.0300 128.90)",
+          "oklch(26.43% 0.0300 128.90)",
+          "oklch(37.86% 0.0300 128.90)",
+          "oklch(49.29% 0.0300 128.90)",
+          "oklch(60.71% 0.0300 128.90)",
+          "oklch(72.14% 0.0300 128.90)",
+          "oklch(83.57% 0.0300 128.90)",
+          "oklch(95.00% 0.0300 128.90)"
+        ]
+      },
+      "selected-sprite": {
+        "role": "neutral",
+        "displayName": "Animación seleccionada",
+        "tonalRamp": [
+          "oklch(15.00% 0.0267 123.47)",
+          "oklch(26.43% 0.0267 123.47)",
+          "oklch(37.86% 0.0267 123.47)",
+          "oklch(49.29% 0.0267 123.47)",
+          "oklch(60.71% 0.0267 123.47)",
+          "oklch(72.14% 0.0267 123.47)",
+          "oklch(83.57% 0.0267 123.47)",
+          "oklch(95.00% 0.0267 123.47)"
+        ]
+      },
+      "preview-surface": {
+        "role": "neutral",
+        "displayName": "Fondo de previsualización",
+        "tonalRamp": [
+          "oklch(15.00% 0.0311 123.36)",
+          "oklch(26.43% 0.0311 123.36)",
+          "oklch(37.86% 0.0311 123.36)",
+          "oklch(49.29% 0.0311 123.36)",
+          "oklch(60.71% 0.0311 123.36)",
+          "oklch(72.14% 0.0311 123.36)",
+          "oklch(83.57% 0.0311 123.36)",
+          "oklch(95.00% 0.0311 123.36)"
+        ]
+      },
+      "inverse-label": {
+        "role": "neutral",
+        "displayName": "Etiqueta inversa",
+        "tonalRamp": [
+          "oklch(15.00% 0.0149 119.10)",
+          "oklch(26.43% 0.0149 119.10)",
+          "oklch(37.86% 0.0149 119.10)",
+          "oklch(49.29% 0.0149 119.10)",
+          "oklch(60.71% 0.0149 119.10)",
+          "oklch(72.14% 0.0149 119.10)",
+          "oklch(83.57% 0.0149 119.10)",
+          "oklch(95.00% 0.0149 119.10)"
+        ]
+      },
+      "sprite-ink": {
+        "role": "neutral",
+        "displayName": "Tinta de sprite",
+        "tonalRamp": [
+          "oklch(15.00% 0.0214 150.41)",
+          "oklch(26.43% 0.0214 150.41)",
+          "oklch(37.86% 0.0214 150.41)",
+          "oklch(49.29% 0.0214 150.41)",
+          "oklch(60.71% 0.0214 150.41)",
+          "oklch(72.14% 0.0214 150.41)",
+          "oklch(83.57% 0.0214 150.41)",
+          "oklch(95.00% 0.0214 150.41)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Título principal",
+        "purpose": "Título del escenario; tamaño fijo de 30px en móvil."
+      },
+      "headline": {
+        "displayName": "Título del catálogo",
+        "purpose": "Encabeza las animaciones; 26px en móvil."
+      },
+      "wordmark": {
+        "displayName": "Nombre a dos líneas",
+        "purpose": "Composición tipográfica local; no es un archivo oficial de logotipo."
+      },
+      "body": {
+        "displayName": "Nota de procedencia",
+        "purpose": "Texto largo con interlineado 1.7 y ancho máximo 75ch."
+      },
+      "label": {
+        "displayName": "Texto funcional",
+        "purpose": "Los ajustes finales mantienen en 12px las etiquetas, estados, notas y pie."
+      },
+      "button": {
+        "displayName": "Acción principal",
+        "purpose": "Botones de conexión y visita; 11px en móvil. Descarga PNG a 12px."
+      }
+    },
+    "shadows": [
+      {
+        "name": "cube-drop",
+        "value": "drop-shadow(0 12px 11px #3440272b)",
+        "purpose": "Filtro exterior de cada carcasa; propiedad filter."
+      },
+      {
+        "name": "front-relief",
+        "value": "inset 2px 2px 3px #ffffff77,inset -3px -4px 7px #00000026",
+        "purpose": "Relieve del frontal de plástico."
+      },
+      {
+        "name": "bezel-recess",
+        "value": "0 3px 4px #0005,inset 2px 3px 2px #131a19,inset -2px -2px 3px #666e64",
+        "purpose": "Profundidad del bisel negro."
+      },
+      {
+        "name": "lcd-recess",
+        "value": "inset 3px 4px 6px #34402c70,inset -1px -1px 2px #d5ddbe",
+        "purpose": "Pantalla hundida en el bisel."
+      },
+      {
+        "name": "hardware-button",
+        "value": "0 3px 1px #101912aa,inset 0 1px #eff4e9",
+        "purpose": "Relieve plateado de los pulsadores."
+      },
+      {
+        "name": "outline-button",
+        "value": "inset 0 0 0 1px #aeb8a4",
+        "purpose": "Contorno plano del control secundario."
+      }
+    ],
+    "motion": [
+      {
+        "name": "cube-separation",
+        "value": "gap .5s cubic-bezier(.2,.8,.2,1)",
+        "purpose": "Conectar o separar las carcasas."
+      },
+      {
+        "name": "switch-thumb",
+        "value": "transform .2s",
+        "purpose": "Desplazamiento de 14px del pomo al activar vida autónoma."
+      },
+      {
+        "name": "shake",
+        "value": "shake .45s ease-out",
+        "purpose": "Agitación manual: 0°; -7° y translateY(-4px); 6°; -3°; 0°."
+      },
+      {
+        "name": "sprite-timing",
+        "value": "durationMs por fotograma",
+        "purpose": "GIF: duraciones originales. PNG: 110 ms; STILL, 440 ms. La velocidad seleccionada multiplica el avance temporal."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: reduce",
+        "purpose": "Pausa al cargar, sin transición de separación, interruptor ni agitación CSS; scroll inmediato. Las acciones explícitas reanudan sprites. No se observa un cambio posterior de preferencia."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "wide",
+        "value": "(min-width: 1450px)"
+      },
+      {
+        "name": "tablet",
+        "value": "(max-width: 800px)"
+      },
+      {
+        "name": "mobile",
+        "value": "(max-width: 580px)"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Botón oscuro",
+      "kind": "button",
+      "refersTo": "button-dark",
+      "description": "Acción de visita; deshabilitada mientras los cubos están separados.",
+      "html": "<button class=\"ds-control ds-button-dark\" type=\"button\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 12h16m-5-5 5 5-5 5\"/></svg>Ir de visita</button>",
+      "css": ".ds-button-dark{font-family:'Trebuchet MS',Arial,sans-serif;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:44px;padding:12px 18px;border:0;border-radius:6px;font-size:13px;font-weight:600;background:var(--ink,#303a31);color:#f0f3e8}.ds-button-dark svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.ds-control{cursor:pointer}.ds-control:hover:not(:disabled){filter:brightness(.94)}.ds-control:active:not(:disabled){transform:translateY(1px)}.ds-control:disabled{opacity:.42;cursor:not-allowed}.ds-control:focus-visible{outline:3px solid var(--focus,#194e69);outline-offset:5px}"
+    },
+    {
+      "name": "Botón de contorno",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Conexión y descarga. La muestra reproduce la apariencia, no la simulación.",
+      "html": "<button class=\"ds-control ds-button-outline\" type=\"button\" aria-pressed=\"true\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"2\" y=\"6\" width=\"8\" height=\"12\" rx=\"2\"/><rect x=\"14\" y=\"6\" width=\"8\" height=\"12\" rx=\"2\"/><path d=\"M10 12h4\"/></svg>Separar cubos</button>",
+      "css": ".ds-button-outline{font-family:'Trebuchet MS',Arial,sans-serif;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:44px;padding:12px 18px;border:0;border-radius:6px;font-size:13px;font-weight:600;background:transparent;color:var(--ink,#303a31);box-shadow:inset 0 0 0 1px #aeb8a4}.ds-button-outline svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.ds-control{cursor:pointer}.ds-control:hover:not(:disabled){filter:brightness(.94)}.ds-control:active:not(:disabled){transform:translateY(1px)}.ds-control:disabled{opacity:.42;cursor:not-allowed}.ds-control:focus-visible{outline:3px solid var(--focus,#194e69);outline-offset:5px}"
+    },
+    {
+      "name": "Botón de icono",
+      "kind": "button",
+      "refersTo": "button-icon",
+      "description": "Pausa y reinicio con nombre accesible.",
+      "html": "<button class=\"ds-control ds-button-icon\" type=\"button\" aria-label=\"Pausar animación\" aria-pressed=\"false\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M8 5v14M16 5v14\"/></svg></button>",
+      "css": ".ds-button-icon{width:44px;height:44px;display:grid;place-items:center;border:0;border-radius:6px;background:transparent;color:var(--ink,#303a31)}.ds-button-icon svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.ds-control{cursor:pointer}.ds-control:hover:not(:disabled){filter:brightness(.94)}.ds-control:active:not(:disabled){transform:translateY(1px)}.ds-control:disabled{opacity:.42;cursor:not-allowed}.ds-control:focus-visible{outline:3px solid var(--focus,#194e69);outline-offset:5px}"
+    },
+    {
+      "name": "Botón de texto",
+      "kind": "button",
+      "refersTo": "button-text",
+      "description": "Agitar cubos y descargar JSON; subrayado en hover.",
+      "html": "<button class=\"ds-control ds-button-text\" type=\"button\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m3 8-2 4 2 4m18-8 2 4-2 4\"/><rect x=\"7\" y=\"5\" width=\"10\" height=\"14\" rx=\"2\" transform=\"rotate(12 12 12)\"/></svg>Agitar cubos</button>",
+      "css": ".ds-button-text{font-family:'Trebuchet MS',Arial,sans-serif;border:0;background:transparent;color:var(--ink,#303a31);display:inline-flex;align-items:center;gap:9px;padding:10px 0;font-size:12px;text-underline-offset:4px}.ds-button-text:hover{text-decoration:underline}.ds-button-text svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.ds-control{cursor:pointer}.ds-control:hover:not(:disabled){filter:brightness(.94)}.ds-control:active:not(:disabled){transform:translateY(1px)}.ds-control:disabled{opacity:.42;cursor:not-allowed}.ds-control:focus-visible{outline:3px solid var(--focus,#194e69);outline-offset:5px}"
+    },
+    {
+      "name": "Opciones de animación",
+      "kind": "chip",
+      "refersTo": "sprite-choice",
+      "description": "Grupo de botones con estado aria-pressed; no es un tablist.",
+      "html": "<div class=\"ds-sprite-options\" role=\"group\" aria-label=\"Elegir una animación\"><button type=\"button\" class=\"ds-control ds-sprite-choice\" aria-pressed=\"true\">Rascarse la cabeza</button><button type=\"button\" class=\"ds-control ds-sprite-choice\" aria-pressed=\"false\">Estirarse</button></div>",
+      "css": ".ds-sprite-options{display:flex;gap:7px;flex-wrap:wrap}.ds-sprite-choice{font-family:'Trebuchet MS',Arial,sans-serif;border:0;background:transparent;color:var(--muted,#5e685b);padding:9px 12px;font-size:12px;border-radius:4px}.ds-sprite-choice[aria-pressed=\"true\"]{background:#d2d9c6;color:var(--ink,#303a31);font-weight:bold}.ds-control{cursor:pointer}.ds-control:hover:not(:disabled){filter:brightness(.94)}.ds-control:active:not(:disabled){transform:translateY(1px)}.ds-control:disabled{opacity:.42;cursor:not-allowed}.ds-control:focus-visible{outline:3px solid var(--focus,#194e69);outline-offset:5px}"
+    },
+    {
+      "name": "Vida autónoma",
+      "kind": "input",
+      "refersTo": "switch-auto",
+      "description": "Checkbox nativo con pista y pomo; estado editable sin JavaScript en la muestra.",
+      "html": "<label class=\"ds-switch-label\"><input class=\"ds-switch-input\" type=\"checkbox\" checked><span class=\"ds-switch\" aria-hidden=\"true\"></span>Vida autónoma</label>",
+      "css": ".ds-switch-label{font-family:'Trebuchet MS',Arial,sans-serif;font-size:12px;color:var(--ink,#303a31);display:flex;align-items:center;gap:10px;cursor:pointer;position:relative}.ds-switch-input{position:absolute;opacity:0;width:33px;height:20px;left:0;top:0;margin:0}.ds-switch{display:block;width:32px;height:18px;border-radius:10px;background:#aeb8a4;padding:3px;box-sizing:border-box;pointer-events:none}.ds-switch:after{content:\"\";display:block;width:12px;height:12px;border-radius:50%;background:#edf0e5;transition:transform .2s}.ds-switch-input:checked+.ds-switch{background:#526b41}.ds-switch-input:checked+.ds-switch:after{transform:translateX(14px)}.ds-switch-input:focus-visible+.ds-switch{outline:3px solid var(--focus,#194e69);outline-offset:4px}@media(prefers-reduced-motion:reduce){.ds-switch:after{transition:none}}"
+    },
+    {
+      "name": "Selector de velocidad",
+      "kind": "input",
+      "refersTo": "speed-select",
+      "description": "Selector nativo con tres velocidades disponibles.",
+      "html": "<label class=\"ds-speed-label\">Velocidad <select class=\"ds-control ds-speed\"><option value=\"0.5\">0,5×</option><option value=\"1\" selected>1×</option><option value=\"2\">2×</option></select></label>",
+      "css": ".ds-speed-label{font-family:'Trebuchet MS',Arial,sans-serif;display:flex;align-items:center;gap:12px;font-size:12px;color:var(--ink,#303a31)}.ds-speed{font-family:'Trebuchet MS',Arial,sans-serif;background:transparent;border:1px solid #aeb8a4;border-radius:4px;padding:7px 24px 7px 9px;font-size:12px;color:var(--ink,#303a31)}.ds-control:focus-visible{outline:3px solid var(--focus,#194e69);outline-offset:5px}"
+    },
+    {
+      "name": "Enlace al catálogo",
+      "kind": "nav",
+      "refersTo": "nav-atlas",
+      "description": "Enlace de cabecera con flecha. Se muestra su variante de escritorio.",
+      "html": "<a class=\"ds-control ds-atlas-link\" href=\"#sprites\">Explorar los sprites <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14m-5-5 5 5-5 5\"/></svg></a>",
+      "css": ".ds-atlas-link{font-family:'Trebuchet MS',Arial,sans-serif;color:var(--ink,#303a31);text-decoration:none;display:inline-flex;align-items:center;gap:12px;font-size:13px;text-underline-offset:4px}.ds-atlas-link:hover{text-decoration:underline}.ds-atlas-link svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.ds-control:focus-visible{outline:3px solid var(--focus,#194e69);outline-offset:5px}"
+    },
+    {
+      "name": "LCD y bisel",
+      "kind": "custom",
+      "refersTo": "lcd-screen",
+      "description": "Muestra estática LCD 32×32: el SVG reproduce la máscara del primer fotograma GIF scratch_head importado. La aplicación usa Canvas. Sin imagen raster adicional.",
+      "html": "<div class=\"ds-bezel\"><div class=\"ds-lcd\"><svg class=\"ds-lcd-pixels\" viewBox=\"0 0 32 32\" role=\"img\" aria-label=\"Fotograma importado de Rascarse la cabeza\"><path fill=\"#303b32\" d=\"M15 11h2v1h-2zM14 12h4v1h-4zM14 13h4v1h-4zM14 14h4v1h-4zM15 15h2v1h-2zM13 16h5v1h-5zM12 17h7v1h-7zM12 18h1v1h-1zM15 18h2v1h-2zM18 18h2v1h-2zM11 19h2v1h-2zM15 19h2v1h-2zM19 19h2v1h-2zM11 20h1v1h-1zM15 20h2v1h-2zM20 20h1v1h-1zM10 21h2v1h-2zM15 21h2v1h-2zM20 21h2v1h-2zM15 22h2v1h-2zM14 23h4v1h-4zM13 24h2v1h-2zM17 24h2v1h-2zM13 25h2v1h-2zM17 25h2v1h-2zM12 26h2v1h-2zM18 26h2v1h-2zM12 27h2v1h-2zM18 27h2v1h-2zM12 28h2v1h-2zM18 28h2v1h-2zM12 29h2v1h-2zM18 29h2v1h-2zM12 30h2v1h-2zM18 30h2v1h-2zM11 31h3v1h-3zM18 31h3v1h-3z\"/></svg></div><span class=\"ds-bezel-label\" aria-hidden=\"true\">STICK</span></div>",
+      "css": ".ds-bezel{position:relative;width:180px;padding:13px 21px 8px;background:linear-gradient(120deg,#3e4340,#151b18 65%,#373b36);border-radius:14px 12px 17px 16px;box-shadow:0 3px 4px #0005,inset 2px 3px 2px #131a19,inset -2px -2px 3px #666e64}.ds-lcd{width:100%;aspect-ratio:1;background:var(--lcd,#aab69b);box-shadow:inset 3px 4px 6px #34402c70,inset -1px -1px 2px #d5ddbe;position:relative;overflow:hidden;border-radius:3px}.ds-lcd:after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,#d8e2c22e,transparent 65%)}.ds-lcd-pixels{display:block;width:100%;height:100%;shape-rendering:crispEdges;filter:drop-shadow(1px 2px 0 #334b231a)}.ds-bezel-label{font-family:'Trebuchet MS',Arial,sans-serif;position:absolute;top:100%;left:0;right:0;text-align:center;color:#c0c5b5;font-size:6px;font-weight:bold;letter-spacing:.18em;padding-top:4px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "El juguete sobre la mesa",
+    "overview": "Esta frase describe el sistema observado; no registra una aprobación adicional de identidad. Las fotografías de Cube World de Radica fijan el objeto de referencia: plástico rojo y naranja, bisel negro, LCD gris verdoso y pequeños pulsadores plateados. La interfaz usa letra sencilla y un fondo claro para que el objeto conserve el protagonismo.\n\nEl sistema se extrae del prototipo local. [PRODUCT.md](PRODUCT.md) recoge el producto y [CUBE_WORLD_SURFACE.md](../../docs/CUBE_WORLD_SURFACE.md) su superficie Experience. Estas decisiones no se extienden a todo Moviemaker ni describen el firmware.",
+    "keyCharacteristics": [
+      "Dos carcasas de plástico cálido sobre un fondo gris verdoso claro.",
+      "Profundidad concentrada en el juguete; controles y catálogo visualmente discretos.",
+      "Personajes de píxeles definidos, sin interpolación al ampliar el Canvas.",
+      "Procedencia visible y exportaciones de los píxeles aportados con sus metadatos."
+    ],
+    "rules": [
+      {
+        "name": "Color de objeto",
+        "body": "El rojo y el naranja describen las carcasas; los estados de conexión se comunican con texto y un indicador separado.",
+        "section": "colors"
+      },
+      {
+        "name": "Profundidad del juguete",
+        "body": "El volumen pertenece a la carcasa y a sus piezas; las secciones de información se distinguen con espacio y separadores.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** conservar las referencias físicas del juguete y comprobar los valores finales de la cascada CSS antes de ampliar el sistema.",
+      "**Do** mantener separados la resolución LCD, el tamaño del fotograma y el tamaño visible escalado.",
+      "**Do** acompañar los estados con etiquetas y conservar foco visible, pausa y adaptación a movimiento reducido.",
+      "**Do** conservar píxeles y tiempos de los GIF, documentar las decisiones del PNG y mantener la procedencia junto a cada exportación."
+    ],
+    "donts": [
+      "**Don't** atribuir al firmware los tiempos elegidos del PNG ni el comportamiento entre cubos.",
+      "**Don't** suavizar los píxeles del personaje ni sustituir sus matrices por una imagen generada de aspecto similar.",
+      "**Don't** convertir los colores de las carcasas en significados de estado ajenos a la implementación.",
+      "**Don't** registrar esta extracción como una nueva identidad aprobada ni trasladarla a todo Moviemaker."
+    ]
+  }
+}

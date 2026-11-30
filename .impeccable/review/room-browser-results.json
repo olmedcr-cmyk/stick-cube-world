@@ -1,0 +1,172 @@
+{
+  "date": "2026-11-05",
+  "ok": true,
+  "browser": "Chrome real",
+  "checks": [
+    "las dieciocho escenas se ejecutan escribiendo y el catálogo anterior sigue intacto",
+    "Su día permite elegir cualquiera de las dieciocho escenas sin desplegar otro cuadrado",
+    "todas las fases se dibujan en Canvas real con dos colores y ninguna coordenada fuera del cuadrado",
+    "el borde inferior es la base y no queda la antigua raya de suelo",
+    "pausa congela una visita y una orden posterior retira al visitante sin restos",
+    "el cerebro ofrece las nuevas escenas y conserva autonomía tras una petición",
+    "escritorio y móvil conservan un único cuadrado centrado sin desbordamiento",
+    "Chrome no presenta errores JavaScript"
+  ],
+  "failures": [],
+  "errors": [],
+  "captures": [
+    "room-contact-1.png",
+    "room-contact-2.png",
+    "room-desktop.png",
+    "room-mobile.png"
+  ],
+  "sampleCount": 1640,
+  "sceneIds": [
+    "jump_rope",
+    "ball_bounce",
+    "wall_ball",
+    "boxing",
+    "dj_set",
+    "drum_kit",
+    "eat_sandwich",
+    "yoga",
+    "exercise_jacks",
+    "wall_stretch",
+    "push_box",
+    "clean_window",
+    "wall_peek",
+    "ceiling_tap",
+    "ceiling_neighbor",
+    "room_greeting",
+    "room_ball_pair",
+    "corner_rest"
+  ],
+  "motionSamples": [
+    {
+      "id": "jump_rope",
+      "distinct": 35
+    },
+    {
+      "id": "ball_bounce",
+      "distinct": 28
+    },
+    {
+      "id": "wall_ball",
+      "distinct": 39
+    },
+    {
+      "id": "boxing",
+      "distinct": 45
+    },
+    {
+      "id": "dj_set",
+      "distinct": 38
+    },
+    {
+      "id": "drum_kit",
+      "distinct": 18
+    },
+    {
+      "id": "eat_sandwich",
+      "distinct": 35
+    },
+    {
+      "id": "yoga",
+      "distinct": 16
+    },
+    {
+      "id": "exercise_jacks",
+      "distinct": 35
+    },
+    {
+      "id": "wall_stretch",
+      "distinct": 42
+    },
+    {
+      "id": "push_box",
+      "distinct": 60
+    },
+    {
+      "id": "clean_window",
+      "distinct": 105
+    },
+    {
+      "id": "wall_peek",
+      "distinct": 43
+    },
+    {
+      "id": "ceiling_tap",
+      "distinct": 26
+    },
+    {
+      "id": "ceiling_neighbor",
+      "distinct": 33
+    },
+    {
+      "id": "room_greeting",
+      "distinct": 55
+    },
+    {
+      "id": "room_ball_pair",
+      "distinct": 66
+    },
+    {
+      "id": "corner_rest",
+      "distinct": 40
+    }
+  ],
+  "layouts": [
+    {
+      "width": 320,
+      "height": 844,
+      "native": [
+        48,
+        48
+      ],
+      "side": 240,
+      "cx": 160,
+      "cy": 422,
+      "ratio": 1,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "native": [
+        48,
+        48
+      ],
+      "side": 288,
+      "cx": 195,
+      "cy": 422,
+      "ratio": 1,
+      "overflow": false
+    },
+    {
+      "width": 793,
+      "height": 1000,
+      "native": [
+        48,
+        48
+      ],
+      "side": 288,
+      "cx": 396.5,
+      "cy": 500,
+      "ratio": 1,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "native": [
+        48,
+        48
+      ],
+      "side": 288,
+      "cx": 720,
+      "cy": 500,
+      "ratio": 1,
+      "overflow": false
+    }
+  ]
+}

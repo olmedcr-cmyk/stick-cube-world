@@ -1,0 +1,448 @@
+{
+  "schemaVersion": 1,
+  "surface": "index.html",
+  "count": 19,
+  "added": 13,
+  "refined": 6,
+  "refinedIds": [
+    "jump_rope",
+    "ball_bounce",
+    "wall_ball",
+    "push_box",
+    "clean_window",
+    "xylophone"
+  ],
+  "combinedExtraCount": 103,
+  "world": {
+    "width": 48,
+    "height": 48,
+    "floorY": 47,
+    "separateFloorLine": false,
+    "sourceFrameSize": 32,
+    "posesPerSecond": 8
+  },
+  "provenance": "19 escenas propias basadas en las referencias aportadas: 13 actividades nuevas y 6 refinadas para el cuadrado completo. Cabeza y torso fuente conservados. Poses, objetos y tiempos propios; no se extraen animaciones del hardware ni se reproducen daños del LCD.",
+  "categories": {
+    "juegos": "Juegos",
+    "deportes": "Deporte",
+    "musica": "Música",
+    "rutina": "Pequeñas rutinas",
+    "ejercicio": "Ejercicio",
+    "espacio": "Su espacio",
+    "visitas": "Con un vecino"
+  },
+  "limits": [
+    "Sólo la portada de un cuadrado; el archivo de cien escenas permanece intacto.",
+    "El visitante es una animación temporal, sin necesidades ni decisiones independientes.",
+    "El saludo superior muestra a un vecino asomado por el techo; no crea otro cuadrado."
+  ],
+  "animations": [
+    {
+      "id": "jump_rope",
+      "label": "Saltar a la cuerda",
+      "category": "juegos",
+      "description": "La cuerda pasa sobre la cabeza y bajo los pies; aterriza en el borde del cuadrado.",
+      "command": "Salta a la cuerda",
+      "keywords": [
+        "saltar la cuerda",
+        "saltando la cuerda",
+        "saltar cuerda",
+        "comba",
+        "salta a la comba",
+        "saltar a la cuerda",
+        "salta a la cuerda"
+      ],
+      "duration": 9.6,
+      "energy": "active",
+      "space": "room",
+      "provenance": "authored-room",
+      "surface": "room",
+      "revision": "refined"
+    },
+    {
+      "id": "ball_bounce",
+      "label": "Botar una pelota",
+      "category": "deportes",
+      "description": "La pelota toca el límite inferior, rebota y vuelve a la mano.",
+      "command": "Bota la pelota",
+      "keywords": [
+        "rebotando una pelota",
+        "rebotar pelota",
+        "rebota una pelota",
+        "rebota la pelota",
+        "pelota rebotando",
+        "botar pelota",
+        "bota una pelota",
+        "juega a la pelota",
+        "juega con una pelota",
+        "juega con la pelota",
+        "jugar con una pelota",
+        "botar una pelota",
+        "bota la pelota"
+      ],
+      "duration": 9.6,
+      "energy": "active",
+      "space": "room",
+      "provenance": "authored-room",
+      "surface": "room",
+      "revision": "refined"
+    },
+    {
+      "id": "wall_ball",
+      "label": "Pelota contra el borde",
+      "category": "deportes",
+      "description": "Lanza contra la pared derecha del cuadrado y atrapa el rebote.",
+      "command": "Lanza la pelota contra la pared",
+      "keywords": [
+        "pelota contra el borde",
+        "pelota contra la pared",
+        "rebote en la pared",
+        "juega con la pared",
+        "lanza la pelota contra la pared"
+      ],
+      "duration": 10.8,
+      "energy": "active",
+      "space": "room",
+      "provenance": "authored-room",
+      "surface": "room",
+      "revision": "refined"
+    },
+    {
+      "id": "boxing",
+      "label": "Boxear con un saco",
+      "category": "deportes",
+      "description": "Alterna los guantes; el saco cuelga del techo y se balancea tras cada golpe.",
+      "command": "Ponte a boxear",
+      "keywords": [
+        "boxea",
+        "boxear",
+        "boxeando",
+        "haz boxeo",
+        "saco de boxeo",
+        "entrena boxeo",
+        "boxear con un saco",
+        "ponte a boxear"
+      ],
+      "duration": 10.8,
+      "energy": "active",
+      "space": "room",
+      "provenance": "authored-room",
+      "surface": "room",
+      "revision": "new"
+    },
+    {
+      "id": "dj_set",
+      "label": "Hacer de DJ",
+      "category": "musica",
+      "description": "Se lleva una mano al auricular y mueve un disco mientras cambia el ritmo.",
+      "command": "Haz de DJ",
+      "keywords": [
+        "dj",
+        "disc jockey",
+        "pincha musica",
+        "pincha música",
+        "mezcla musica",
+        "haciendo de dj",
+        "hacer de dj",
+        "haz de dj"
+      ],
+      "duration": 10.4,
+      "energy": "active",
+      "space": "room",
+      "provenance": "authored-room",
+      "surface": "room",
+      "revision": "new"
+    },
+    {
+      "id": "drum_kit",
+      "label": "Tocar la batería",
+      "category": "musica",
+      "description": "Alterna las baquetas entre caja, bombo y platillo, apoyados en la base del cuadrado.",
+      "command": "Toca la batería",
+      "keywords": [
+        "bateria",
+        "batería",
+        "tocando la bateria",
+        "toca una bateria",
+        "bombo",
+        "toca la bateria",
+        "tocar la batería",
+        "toca la batería"
+      ],
+      "duration": 10.4,
+      "energy": "active",
+      "space": "room",
+      "provenance": "authored-room",
+      "surface": "room",
+      "revision": "new"
+    },
+    {
+      "id": "eat_sandwich",
+      "label": "Comer un bocata",
+      "category": "rutina",
+      "description": "Acerca el bocata a la boca, da tres bocados y termina las migas.",
+      "command": "Come un bocata",
+      "keywords": [
+        "bocata",
+        "bocadillo",
+        "sandwich",
+        "sándwich",
+        "comiendo algo",
+        "come algo",
+        "comer algo",
+        "comer un bocata",
+        "come un bocata"
+      ],
+      "duration": 9.6,
+      "energy": "calm",
+      "space": "room",
+      "provenance": "authored-room",
+      "surface": "room",
+      "revision": "new"
+    },
+    {
+      "id": "yoga",
+      "label": "Hacer yoga",
+      "category": "rutina",
+      "description": "Se sienta con las piernas cruzadas y las palmas abiertas; respira y vuelve a levantarse.",
+      "command": "Haz yoga",
+      "keywords": [
+        "yoga",
+        "hacer yoga",
+        "pose de loto",
+        "posicion de loto",
+        "medita",
+        "meditar",
+        "haz yoga"
+      ],
+      "duration": 10.4,
+      "energy": "calm",
+      "space": "room",
+      "provenance": "authored-room",
+      "surface": "room",
+      "revision": "new"
+    },
+    {
+      "id": "exercise_jacks",
+      "label": "Hacer ejercicio",
+      "category": "deportes",
+      "description": "Salta abriendo brazos y piernas, y vuelve a apoyar los pies en el borde inferior.",
+      "command": "Haz ejercicio",
+      "keywords": [
+        "ejercicio",
+        "haciendo ejercicio",
+        "jumping jacks",
+        "saltos de tijera",
+        "ejercitate",
+        "entrena",
+        "hacer ejercicio",
+        "haz ejercicio"
+      ],
+      "duration": 9.6,
+      "energy": "active",
+      "space": "room",
+      "provenance": "authored-room",
+      "surface": "room",
+      "revision": "new"
+    },
+    {
+      "id": "wall_stretch",
+      "label": "Estirarse contra la pared",
+      "category": "ejercicio",
+      "description": "Apoya las manos en el borde derecho y estira una pierna sin separar el otro pie de la base.",
+      "command": "Estírate contra la pared",
+      "keywords": [
+        "Estirarse contra la pared",
+        "Estírate contra la pared",
+        "stretching",
+        "ejercicio de stretching",
+        "ejercicio de estiramiento",
+        "estiramiento en la pared",
+        "stretching en la pared",
+        "estira contra la pared"
+      ],
+      "duration": 12,
+      "energy": "calm",
+      "surface": "room",
+      "revision": "new"
+    },
+    {
+      "id": "push_box",
+      "label": "Llevar una caja hasta la pared",
+      "category": "espacio",
+      "description": "Empuja una caja sobre la base hasta que toca el borde derecho, comprueba que ya no avanza y vuelve.",
+      "command": "Empuja la caja hasta la pared",
+      "keywords": [
+        "Llevar una caja hasta la pared",
+        "Empuja la caja hasta la pared",
+        "empuja la caja",
+        "mueve una caja",
+        "mover una caja",
+        "mueve la caja",
+        "empujar caja"
+      ],
+      "duration": 12,
+      "energy": "active",
+      "surface": "room",
+      "revision": "refined"
+    },
+    {
+      "id": "clean_window",
+      "label": "Limpiar todo el cristal",
+      "category": "espacio",
+      "description": "Recorre el frente del cuadrado con una escobilla larga, limpiando arriba, en medio y junto a la base.",
+      "command": "Limpia los cristales",
+      "keywords": [
+        "Limpiar todo el cristal",
+        "Limpia los cristales",
+        "limpia el cristal",
+        "limpia la ventana",
+        "limpiar cristales",
+        "limpia todo el cuadrado",
+        "limpia el vidrio"
+      ],
+      "duration": 13,
+      "energy": "active",
+      "surface": "room",
+      "revision": "refined"
+    },
+    {
+      "id": "wall_peek",
+      "label": "Curiosear por el borde",
+      "category": "espacio",
+      "description": "Se acerca a la pared izquierda, apoya una mano, mira al otro lado y regresa a su sitio.",
+      "command": "Mira por el borde",
+      "keywords": [
+        "Curiosear por el borde",
+        "Mira por el borde",
+        "asómate por el borde",
+        "asomate por la pared",
+        "mira la pared",
+        "curiosea por el borde"
+      ],
+      "duration": 10,
+      "energy": "calm",
+      "surface": "room",
+      "revision": "new"
+    },
+    {
+      "id": "ceiling_tap",
+      "label": "Tocar el techo",
+      "category": "espacio",
+      "description": "Sube una escalera apoyada en la base, toca el límite superior con la mano y vuelve a bajar.",
+      "command": "Toca el techo",
+      "keywords": [
+        "Tocar el techo",
+        "Toca el techo",
+        "sube a tocar el techo",
+        "sube la escalera del techo",
+        "comprueba el techo",
+        "tocar techo"
+      ],
+      "duration": 14,
+      "energy": "active",
+      "surface": "room",
+      "revision": "new"
+    },
+    {
+      "id": "ceiling_neighbor",
+      "label": "Saludar al vecino de arriba",
+      "category": "visitas",
+      "description": "Un vecino se asoma boca abajo desde el borde superior; se miran y se saludan antes de despedirse.",
+      "command": "Saluda al vecino de arriba",
+      "keywords": [
+        "Saludar al vecino de arriba",
+        "Saluda al vecino de arriba",
+        "mira al vecino de arriba",
+        "mírense arriba y abajo",
+        "mira arriba",
+        "vecino arriba",
+        "uno arriba y otro abajo"
+      ],
+      "duration": 12,
+      "energy": "calm",
+      "surface": "room",
+      "revision": "new"
+    },
+    {
+      "id": "room_greeting",
+      "label": "Una visita en su cuadrado",
+      "category": "visitas",
+      "description": "Pip entra por el borde derecho, ambos se saludan y chocan una mano antes de que vuelva a su casa.",
+      "command": "Saluda a Pip en tu cuadrado",
+      "keywords": [
+        "Una visita en su cuadrado",
+        "Saluda a Pip en tu cuadrado",
+        "salúdense juntos",
+        "saluda al vecino",
+        "dos juntos en el cubo",
+        "recibe una visita",
+        "que venga Pip"
+      ],
+      "duration": 12,
+      "energy": "calm",
+      "surface": "room",
+      "revision": "new"
+    },
+    {
+      "id": "room_ball_pair",
+      "label": "Pasarse la pelota en casa",
+      "category": "visitas",
+      "description": "Un vecino entra en su cuadrado y ambos se pasan una sola pelota de mano a mano; después se despiden.",
+      "command": "Pasa la pelota a Pip",
+      "keywords": [
+        "Pasarse la pelota en casa",
+        "Pasa la pelota a Pip",
+        "juega con Pip a la pelota",
+        "dos jugando con una pelota",
+        "pásense la pelota",
+        "pasarse la pelota",
+        "pelota con el vecino"
+      ],
+      "duration": 14,
+      "energy": "active",
+      "surface": "room",
+      "revision": "new"
+    },
+    {
+      "id": "corner_rest",
+      "label": "Descansar en la esquina",
+      "category": "espacio",
+      "description": "Se sienta junto al borde izquierdo, apoya la espalda y estira las piernas sobre la base del cuadrado.",
+      "command": "Descansa en la esquina",
+      "keywords": [
+        "Descansar en la esquina",
+        "Descansa en la esquina",
+        "siéntate en la esquina",
+        "sientate contra la pared",
+        "apóyate en la esquina",
+        "descansar esquina"
+      ],
+      "duration": 12,
+      "energy": "calm",
+      "surface": "room",
+      "revision": "new"
+    },
+    {
+      "id": "xylophone",
+      "label": "Tocar el xilófono",
+      "category": "musica",
+      "description": "Alterna dos mazas sobre seis láminas separadas de distintos tamaños.",
+      "command": "Toca el xilófono",
+      "keywords": [
+        "xilofono",
+        "xilófono",
+        "toca xilofono",
+        "toca el xilofono",
+        "toca el xilófono",
+        "tocar el xilófono"
+      ],
+      "duration": 8,
+      "energy": "active",
+      "space": "room",
+      "provenance": "authored-room",
+      "surface": "room",
+      "revision": "refined"
+    }
+  ]
+}

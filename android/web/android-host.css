@@ -1,0 +1,15 @@
+/* La app conserva el cuadrado y elimina controles de servicios externos. */
+.mind-settings, .archive-links { display: none; }
+.pet-controls { flex-wrap: wrap; gap: 8px; }
+.pet-controls button, #talk-input, #room-choice, #room-play,
+#day-details > summary, .text-button { min-height: 48px; min-width: 48px; }
+.message-field { gap: 8px; }
+#talk-send { width: 48px; height: 48px; }
+.room-choice-row { flex-wrap: wrap; }
+#room-choice { flex-basis: 160px; }
+#room-play { flex-grow: 1; }
+#android-widget-settings { margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--line); }
+#android-widget-settings p { margin: 0 0 12px; }
+#android-widget-settings > p:first-child { color: var(--ink); }
+#android-pin-widget { color: var(--ink); }
+#android-widget-status:empty { display: none; }

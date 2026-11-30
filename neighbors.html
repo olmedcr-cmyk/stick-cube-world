@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f1e8">
+  <meta name="description" content="Stick y Pip, dos pequeños vecinos de píxeles. Háblales, acércalos y deja que hagan su vida.">
+  <title>Stick y Pip · Dos pequeños vecinos</title>
+  <link rel="stylesheet" href="pet.css?v=duo1">
+  <script src="sheet-data.js?v=source2" defer></script>
+  <script src="assets/imported/gif-data.js?v=source2" defer></script>
+  <script src="activities.js?v=blinds2" defer></script>
+  <script src="sprites.js?v=activities1" defer></script>
+  <script src="stick-drawing.js?v=walk1" defer></script>
+  <script src="extra-scenes-a.js?v=walk1" defer></script>
+  <script src="extra-scenes-b.js?v=extras1" defer></script>
+  <script src="extra-animations.js?v=extras1" defer></script>
+  <script src="pet-engine.js?v=extras1" defer></script>
+  <script src="duo-engine.js?v=walk1" defer></script>
+  <script src="duo-renderer.js?v=walk1" defer></script>
+  <script src="pet-app.js?v=walk1" defer></script>
+</head>
+<body>
+  <div class="pet-page">
+    <header class="page-header">
+      <div class="identity">
+        <h1 id="pet-name">Stick y Pip<span aria-hidden="true">.</span></h1>
+        <p>Dos pequeños vecinos.</p>
+      </div>
+      <div class="pet-controls" role="group" aria-label="Comportamiento de los dos personajes">
+        <button id="pet-auto" class="quiet-button autonomy-button" type="button" aria-pressed="true"><span class="live-dot" aria-hidden="true"></span>A su aire</button>
+        <button id="pet-pause" class="quiet-button" type="button" aria-pressed="false">Pausar</button>
+      </div>
+    </header>
+
+    <main class="pet-space">
+      <section class="habitat-section" aria-label="El mundo de Stick y Pip">
+        <div class="habitat-caption">
+          <p id="pet-personality">Stick · Curioso y juguetón</p>
+          <div class="view-controls" role="group" aria-label="Vista del mundo">
+            <button id="view-together" type="button" aria-pressed="true">Dos cubos</button>
+            <button id="view-solo" type="button" aria-pressed="false">Su mundo</button>
+          </div>
+        </div>
+        <p id="pet-thought" class="pet-thought">A ver qué pasa hoy…</p>
+        <div class="character-selectors" role="group" aria-label="Elegir un personaje">
+            <button id="select-stick" type="button" aria-pressed="true"><strong>Stick</strong><span>Curioso y juguetón</span></button>
+            <button id="select-pip" type="button" aria-pressed="false"><strong>Pip</strong><span>Tranquilo e ingenioso</span></button>
+        </div>
+        <div id="duo-area">
+          <div class="duo-habitat">
+            <button id="duo-touch" type="button" aria-label="Saludar al personaje seleccionado">
+              <canvas id="duo-canvas" width="128" height="64" role="img" aria-label="Stick y Pip en dos cuadrados conectados">Stick y Pip, cada uno en su cuadrado.</canvas>
+            </button>
+            <span class="touch-hint" aria-hidden="true">Toca para saludar</span>
+          </div>
+          <div class="duo-relationship">
+            <p id="duo-status" role="status">Cada uno está en su casa.</p>
+            <span id="duo-affinity">Se están conociendo</span>
+          </div>
+          <div class="duo-tools" role="group" aria-label="Conexión entre los cubos">
+            <button id="duo-connection" type="button" class="quiet-button">Separar cubos</button>
+            <button id="duo-home" type="button" class="quiet-button">Cada uno a casa</button>
+          </div>
+          <div class="interaction-choices" role="group" aria-label="Actividades para los dos">
+            <button type="button" data-interaction="greet">Saludar</button>
+            <button type="button" data-interaction="visit">Ir de visita</button>
+            <button type="button" data-interaction="ball">Pasar la pelota</button>
+            <button type="button" data-interaction="high_five">Chocar las manos</button>
+            <button type="button" data-interaction="tug">Tirar de la cuerda</button>
+            <button type="button" data-interaction="help">Mover una caja</button>
+            <button type="button" data-interaction="gift">Hacer un regalo</button>
+            <button type="button" data-interaction="dance">Bailar juntos</button>
+          </div>
+        </div>
+        <div id="solo-area" hidden>
+          <p id="room-label">Planta 1 · Cuadrado 2</p>
+          <div class="habitat">
+            <button id="pet-touch" type="button" aria-label="Saludar a Stick">
+              <canvas id="pet-canvas" width="96" height="96" role="img" aria-label="Stick en nueve cuadrados conectados">Stick, tu mascota virtual.</canvas>
+            </button>
+            <span class="touch-hint" aria-hidden="true">Tócalo para saludar</span>
+          </div>
+        </div>
+        <div class="activity-line">
+          <p id="pet-action">Explorando su mundo</p>
+          <span id="pet-origin">Por su cuenta</span>
+        </div>
+      </section>
+
+      <section class="chat-section" aria-labelledby="chat-title">
+        <div class="chat-header">
+          <h2 id="chat-title">Háblales</h2>
+          <p id="chat-help">Elige a quién hablar. Puedes proponer un juego o contarle cómo estás.</p>
+        </div>
+        <div id="chat-log" role="log" aria-live="polite" aria-relevant="additions text" aria-label="Conversación con Stick y Pip"></div>
+        <form id="chat-form">
+          <label class="message-recipient" for="message-target">A quién
+            <select id="message-target" name="target">
+              <option value="selected">Personaje seleccionado</option>
+              <option value="stick">Stick</option>
+              <option value="pip">Pip</option>
+              <option value="both">Los dos</option>
+            </select>
+          </label>
+          <label class="sr-only" for="message-input">Tu mensaje</label>
+          <div class="message-field">
+            <input id="message-input" name="message" type="text" maxlength="500" placeholder="Dile algo a Stick…" autocomplete="off" aria-describedby="chat-help" required>
+            <button id="send-message" type="submit"><span class="sr-only">Enviar</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></button>
+          </div>
+        </form>
+        <div class="suggestions" role="group" aria-label="Ideas para hablar con los personajes">
+          <button type="button" data-message="Hola">Hola</button>
+          <button type="button" id="suggest-travel">Sube al de arriba</button>
+          <button type="button" id="suggest-ball">Juega a la pelota</button>
+          <button type="button" data-message="¿Cómo estás?">¿Cómo estás?</button>
+        </div>
+      </section>
+
+      <section class="needs-section" aria-labelledby="selected-name">
+        <h2 id="selected-name">Cómo está Stick</h2>
+        <div class="need-row">
+          <label for="need-energy">Energía</label>
+          <progress id="need-energy" max="100" value="85" aria-describedby="energy-label">85 de 100</progress>
+          <span id="energy-label">85</span>
+        </div>
+        <div class="need-row">
+          <label for="need-mood">Ánimo</label>
+          <progress id="need-mood" max="100" value="80" aria-describedby="mood-label">80 de 100</progress>
+          <span id="mood-label">80</span>
+        </div>
+        <div class="need-row">
+          <label for="need-social">Compañía</label>
+          <progress id="need-social" max="100" value="70" aria-describedby="social-label">70 de 100</progress>
+          <span id="social-label">70</span>
+        </div>
+        <p id="memory-note">Su estado se guarda en este dispositivo. La conversación no se guarda.</p>
+      </section>
+    </main>
+
+    <section class="animation-library" aria-labelledby="library-title">
+      <div class="library-heading">
+        <div><h2 id="library-title">100 pequeñas aventuras</h2><p>Elige una para verla en su mundo. También puedes pedírsela por escrito.</p><p id="library-target">Las animaciones se envían a Stick.</p></div>
+        <button type="button" id="surprise-animation" class="quiet-button">Sorpréndeme</button>
+      </div>
+      <div class="library-filters">
+        <label>Buscar una animación<input id="animation-search" type="search" placeholder="Pelota, cristales, escalera…" maxlength="100"></label>
+        <label>Familia<select id="animation-category"><option value="">Todas las familias</option></select></label>
+        <span id="animation-count" role="status">100 animaciones</span>
+      </div>
+      <div id="animation-grid" class="animation-grid"></div>
+      <p id="animation-empty" hidden>No encuentro esa animación. Prueba otra palabra o cambia la familia.</p>
+      <nav class="library-pages" aria-label="Páginas de animaciones"><button id="animation-prev" type="button" class="quiet-button">Anterior</button><span id="animation-page">1 / 9</span><button id="animation-next" type="button" class="quiet-button">Siguiente</button></nav>
+      <p class="library-note">Escenas nuevas a partir del personaje original. Objetos, movimientos y tiempos propios.</p>
+    </section>
+
+    <footer class="page-footer">
+      <details id="about-pet">
+        <summary>Cómo funciona</summary>
+        <div class="about-copy">
+          <p>Stick es curioso y juguetón; Pip, tranquilo e ingenioso. Cada uno tiene su energía, su ánimo y sus ganas de compañía. Con los cubos conectados pueden visitarse, compartir objetos y jugar juntos en ocho actividades. También puedes explorar los nueve cuadrados de cada personaje en «Su mundo».</p>
+          <p>Deciden qué hacer y entienden frases comunes en español mediante reglas locales; todavía no mantienen una conversación abierta con inteligencia artificial. Funciona sin conexión y recuerda sus estados en este dispositivo, sin guardar tus mensajes.</p>
+        </div>
+      </details>
+      <div class="footer-actions">
+        <a href="cube.html#sprites">Archivo de sprites <span aria-hidden="true">↗</span></a>
+        <button id="pet-reset" type="button">Empezar de nuevo</button>
+      </div>
+    </footer>
+  </div>
+  <p id="feedback" class="sr-only" role="status" aria-live="polite"></p>
+  <noscript><p class="noscript-notice">Activa JavaScript para que Stick y Pip puedan moverse, tomar decisiones y responder a tus mensajes.</p></noscript>
+</body>
+</html>

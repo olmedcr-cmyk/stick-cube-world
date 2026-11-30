@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f1e8">
+  <meta name="description" content="Stick, un pequeño compañero de píxeles que hace su vida a tu lado.">
+  <title>Stick · A su aire</title>
+  <link rel="stylesheet" href="single.css?v=toy1">
+  <script src="sheet-data.js?v=source2" defer></script>
+  <script src="assets/imported/gif-data.js?v=source2" defer></script>
+  <script src="activities.js?v=daily1" defer></script>
+  <script src="sprites.js?v=daily1" defer></script>
+  <script src="stick-drawing.js?v=daily1" defer></script>
+  <script src="extra-scenes-a.js?v=daily1" defer></script>
+  <script src="extra-scenes-b.js?v=daily1" defer></script>
+  <script src="extra-animations.js?v=daily1" defer></script>
+  <script src="room-scenes-play.js?v=room1" defer></script>
+  <script src="room-scenes-space.js?v=room1" defer></script>
+  <script src="room-scene-xylophone.js?v=room2" defer></script>
+  <script src="room-animations.js?v=room2" defer></script>
+  <script src="pet-engine.js?v=daily1" defer></script>
+  <script src="daily-brain.js?v=daily1" defer></script>
+  <script src="local-mind.js?v=daily1" defer></script>
+  <script src="single-renderer.js?v=daily1" defer></script>
+  <script src="single-app.js?v=grid1" defer></script>
+</head>
+<body>
+  <main class="companion" aria-label="El pequeño mundo de Stick">
+    <header class="scene-heading sr-only">
+      <div class="identity"><h1>Stick</h1><time id="local-clock" aria-label="Hora local">--:--</time></div>
+      <p id="single-thought">A ver qué trae el día…</p>
+      <p id="single-action" role="status">Mirando a su alrededor</p>
+      <p id="grid-info" hidden><span id="grid-dimensions"></span></p>
+    </header>
+
+    <div class="toy">
+      <div class="bezel">
+        <div class="single-world" id="single-world">
+          <button id="single-touch" type="button" aria-label="Saludar a Stick">
+            <canvas id="single-canvas" width="48" height="48" role="img" aria-label="Stick en su cuadrado">Stick, tu pequeño compañero.</canvas>
+          </button>
+        </div>
+      </div>
+      <div class="pet-controls" role="group" aria-label="Acompañar a Stick">
+        <button id="grid-toggle" type="button" aria-pressed="false" aria-controls="single-world" title="Cuadrícula">Cuadrícula</button>
+        <button id="pause-pet" type="button" aria-pressed="false" title="Pausar o reanudar">Pausar</button>
+        <button id="day-toggle" type="button" aria-expanded="false" aria-controls="day-details" title="Su día">Su día</button>
+      </div>
+    </div>
+
+    <div class="scene-footer">
+      <section id="talk-panel" aria-label="Hablar con Stick">
+        <form id="talk-form">
+          <label class="sr-only" for="talk-input">Tu mensaje para Stick</label>
+          <div class="message-field">
+            <input id="talk-input" type="text" maxlength="500" placeholder="Dile algo…" autocomplete="off" required>
+            <button id="talk-send" type="submit" aria-label="Enviar mensaje" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></button>
+          </div>
+        </form>
+        <p id="talk-reply" role="status"></p>
+      </section>
+
+      <details id="day-details">
+        <summary>Su día</summary>
+        <div class="day-content">
+          <p id="day-period">Su rutina sigue tu hora local.</p>
+          <div class="needs" aria-label="Cómo se encuentra Stick">
+            <div class="need-row"><label for="energy">Energía</label><progress id="energy" max="100" value="82" aria-describedby="energy-value">82 de 100</progress><span id="energy-value">82</span></div>
+            <div class="need-row"><label for="mood">Ánimo</label><progress id="mood" max="100" value="84" aria-describedby="mood-value">84 de 100</progress><span id="mood-value">84</span></div>
+            <div class="need-row"><label for="social">Compañía</label><progress id="social" max="100" value="72" aria-describedby="social-value">72 de 100</progress><span id="social-value">72</span></div>
+          </div>
+          <div class="room-activities">
+            <label for="room-choice">Probar una actividad</label>
+            <div class="room-choice-row">
+              <select id="room-choice" aria-describedby="room-description"></select>
+              <button id="room-play" type="button">Vamos</button>
+            </div>
+            <p id="room-description"></p>
+          </div>
+          <div class="mind-settings">
+            <label class="mind-toggle"><input id="use-mind" type="checkbox" checked><span>Usar IA local</span></label>
+            <p id="mind-status" role="status">Rutina local</p>
+            <p id="mind-help">Si hay un modelo disponible en tu ordenador, puede elegir sus próximas actividades. Su rutina continúa aunque no lo haya.</p>
+            <button id="retry-mind" class="text-button" type="button">Volver a conectar</button>
+          </div>
+          <p id="storage-note">Su estado se guarda en este dispositivo. Tus mensajes no se guardan.</p>
+          <nav class="archive-links" aria-label="Versiones y archivos"><a href="neighbors.html">Vecinos y animaciones</a><a href="cube.html#sprites">Archivo de sprites</a></nav>
+        </div>
+      </details>
+    </div>
+  </main>
+  <noscript><p class="noscript-notice">Activa JavaScript para que Stick pueda moverse y hacer su vida.</p></noscript>
+</body>
+</html>

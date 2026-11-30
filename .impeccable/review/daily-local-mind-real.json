@@ -1,0 +1,38 @@
+{
+  "ok": true,
+  "checkedAt": "2026-11-05T12:24:10.098Z",
+  "provider": "Ollama local real",
+  "model": "qwen3:0.6b",
+  "endpoint": "http://127.0.0.1:11434",
+  "corsAllowedOrigin": "http://127.0.0.1:8765",
+  "samples": [
+    {
+      "hour": 9,
+      "period": "morning",
+      "latencyMs": 289,
+      "decision": {
+        "action": "stretch",
+        "thought": "Me apetece estirarme un poquito."
+      }
+    },
+    {
+      "hour": 15,
+      "period": "day",
+      "latencyMs": 173,
+      "decision": {
+        "action": "motion",
+        "thought": "Voy a dar un pequeño paseo."
+      }
+    },
+    {
+      "hour": 23,
+      "period": "night",
+      "latencyMs": 140,
+      "decision": {
+        "action": "sleep",
+        "thought": "Me voy a dormir un ratito."
+      }
+    }
+  ],
+  "limitations": "Comprueba la API y su cabecera CORS; no sustituye la integración en un navegador."
+}

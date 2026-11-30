@@ -1,0 +1,2055 @@
+{
+  "groups": {
+    "idle": [
+      {
+        "rect": [
+          1,
+          1,
+          12,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 0
+      }
+    ],
+    "idle2": [
+      {
+        "rect": [
+          1,
+          23,
+          12,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 0
+      },
+      {
+        "rect": [
+          14,
+          22,
+          10,
+          22
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 1
+      },
+      {
+        "rect": [
+          25,
+          23,
+          14,
+          21
+        ],
+        "row": 0,
+        "markers": [
+          "still"
+        ],
+        "index": 2
+      },
+      {
+        "rect": [
+          40,
+          23,
+          14,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 3
+      },
+      {
+        "rect": [
+          55,
+          23,
+          14,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 4
+      },
+      {
+        "rect": [
+          70,
+          22,
+          10,
+          22
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 5
+      }
+    ],
+    "stretch": [
+      {
+        "rect": [
+          1,
+          49,
+          12,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 0
+      },
+      {
+        "rect": [
+          14,
+          50,
+          12,
+          20
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 1
+      },
+      {
+        "rect": [
+          27,
+          51,
+          12,
+          19
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 2
+      },
+      {
+        "rect": [
+          40,
+          52,
+          12,
+          18
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 3
+      },
+      {
+        "rect": [
+          53,
+          49,
+          12,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 4
+      },
+      {
+        "rect": [
+          66,
+          48,
+          12,
+          22
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 5
+      },
+      {
+        "rect": [
+          79,
+          46,
+          12,
+          24
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 6
+      },
+      {
+        "rect": [
+          92,
+          45,
+          12,
+          25
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 7
+      },
+      {
+        "rect": [
+          105,
+          45,
+          18,
+          25
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 8
+      },
+      {
+        "rect": [
+          124,
+          45,
+          18,
+          25
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 9
+      },
+      {
+        "rect": [
+          143,
+          44,
+          16,
+          26
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 10
+      },
+      {
+        "rect": [
+          160,
+          43,
+          16,
+          27
+        ],
+        "row": 0,
+        "markers": [
+          "still"
+        ],
+        "index": 11
+      },
+      {
+        "rect": [
+          177,
+          45,
+          16,
+          25
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 12
+      }
+    ],
+    "sit": [
+      {
+        "rect": [
+          1,
+          71,
+          12,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 0
+      },
+      {
+        "rect": [
+          14,
+          72,
+          12,
+          20
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 1
+      },
+      {
+        "rect": [
+          27,
+          73,
+          12,
+          19
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 2
+      },
+      {
+        "rect": [
+          40,
+          76,
+          12,
+          16
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 3
+      },
+      {
+        "rect": [
+          53,
+          78,
+          12,
+          14
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 4
+      },
+      {
+        "rect": [
+          66,
+          79,
+          12,
+          13
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 5
+      },
+      {
+        "rect": [
+          79,
+          80,
+          12,
+          12
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 6
+      },
+      {
+        "rect": [
+          92,
+          81,
+          12,
+          11
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 7
+      },
+      {
+        "rect": [
+          105,
+          80,
+          12,
+          12
+        ],
+        "row": 0,
+        "markers": [
+          "still"
+        ],
+        "index": 8
+      },
+      {
+        "rect": [
+          118,
+          79,
+          12,
+          13
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 9
+      },
+      {
+        "rect": [
+          131,
+          78,
+          12,
+          14
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 10
+      },
+      {
+        "rect": [
+          144,
+          76,
+          12,
+          16
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 11
+      },
+      {
+        "rect": [
+          157,
+          73,
+          12,
+          19
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 12
+      },
+      {
+        "rect": [
+          170,
+          72,
+          12,
+          20
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 13
+      }
+    ],
+    "mad": [
+      {
+        "rect": [
+          1,
+          99,
+          12,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 0
+      },
+      {
+        "rect": [
+          14,
+          100,
+          12,
+          20
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 1
+      },
+      {
+        "rect": [
+          27,
+          98,
+          12,
+          22
+        ],
+        "row": 0,
+        "markers": [
+          "still"
+        ],
+        "index": 2
+      },
+      {
+        "rect": [
+          40,
+          95,
+          12,
+          25
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 3
+      },
+      {
+        "rect": [
+          53,
+          93,
+          14,
+          27
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 4
+      },
+      {
+        "rect": [
+          68,
+          97,
+          12,
+          22
+        ],
+        "row": 0,
+        "markers": [
+          "still"
+        ],
+        "index": 5
+      },
+      {
+        "rect": [
+          81,
+          97,
+          12,
+          22
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 6
+      },
+      {
+        "rect": [
+          94,
+          97,
+          10,
+          22
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 7
+      },
+      {
+        "rect": [
+          105,
+          97,
+          10,
+          22
+        ],
+        "row": 0,
+        "markers": [
+          "still"
+        ],
+        "index": 8
+      },
+      {
+        "rect": [
+          116,
+          97,
+          10,
+          22
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 9
+      },
+      {
+        "rect": [
+          127,
+          97,
+          12,
+          22
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 10
+      },
+      {
+        "rect": [
+          140,
+          97,
+          12,
+          22
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 11
+      },
+      {
+        "rect": [
+          153,
+          97,
+          12,
+          22
+        ],
+        "row": 0,
+        "markers": [
+          "loop"
+        ],
+        "index": 12
+      },
+      {
+        "rect": [
+          166,
+          97,
+          12,
+          22
+        ],
+        "row": 0,
+        "markers": [
+          "loop"
+        ],
+        "index": 13
+      },
+      {
+        "rect": [
+          179,
+          97,
+          12,
+          22
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 14
+      },
+      {
+        "rect": [
+          192,
+          97,
+          12,
+          22
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 15
+      },
+      {
+        "rect": [
+          205,
+          97,
+          12,
+          22
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 16
+      },
+      {
+        "rect": [
+          218,
+          97,
+          10,
+          22
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 17
+      }
+    ],
+    "unlabeled_row_121": [
+      {
+        "rect": [
+          1,
+          121,
+          12,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 0
+      },
+      {
+        "rect": [
+          14,
+          121,
+          12,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 1
+      },
+      {
+        "rect": [
+          27,
+          121,
+          13,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 2
+      },
+      {
+        "rect": [
+          41,
+          121,
+          13,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 3
+      },
+      {
+        "rect": [
+          55,
+          121,
+          13,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 4
+      },
+      {
+        "rect": [
+          69,
+          121,
+          12,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 5
+      },
+      {
+        "rect": [
+          82,
+          121,
+          13,
+          21
+        ],
+        "row": 0,
+        "markers": [
+          "loop"
+        ],
+        "index": 6
+      },
+      {
+        "rect": [
+          96,
+          121,
+          13,
+          21
+        ],
+        "row": 0,
+        "markers": [
+          "loop"
+        ],
+        "index": 7
+      }
+    ],
+    "itch_head": [
+      {
+        "rect": [
+          1,
+          144,
+          12,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 0
+      },
+      {
+        "rect": [
+          14,
+          144,
+          14,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 1
+      },
+      {
+        "rect": [
+          29,
+          144,
+          13,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 2
+      },
+      {
+        "rect": [
+          43,
+          143,
+          13,
+          22
+        ],
+        "row": 0,
+        "markers": [
+          "loop"
+        ],
+        "index": 3
+      },
+      {
+        "rect": [
+          57,
+          143,
+          13,
+          22
+        ],
+        "row": 0,
+        "markers": [
+          "loop"
+        ],
+        "index": 4
+      },
+      {
+        "rect": [
+          71,
+          144,
+          13,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 5
+      },
+      {
+        "rect": [
+          85,
+          144,
+          14,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 6
+      }
+    ],
+    "cube_turn": [
+      {
+        "rect": [
+          1,
+          166,
+          12,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 0
+      },
+      {
+        "rect": [
+          14,
+          166,
+          14,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 1
+      },
+      {
+        "rect": [
+          29,
+          166,
+          14,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 2
+      },
+      {
+        "rect": [
+          44,
+          172,
+          18,
+          15
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 3
+      },
+      {
+        "rect": [
+          63,
+          171,
+          18,
+          16
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 4
+      },
+      {
+        "rect": [
+          82,
+          174,
+          19,
+          13
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 5
+      },
+      {
+        "rect": [
+          102,
+          179,
+          23,
+          8
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 6
+      },
+      {
+        "rect": [
+          126,
+          182,
+          26,
+          5
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 7
+      },
+      {
+        "rect": [
+          153,
+          181,
+          28,
+          6
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 8
+      },
+      {
+        "rect": [
+          182,
+          182,
+          26,
+          5
+        ],
+        "row": 0,
+        "markers": [
+          "still"
+        ],
+        "index": 9
+      },
+      {
+        "rect": [
+          209,
+          181,
+          27,
+          6
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 10
+      },
+      {
+        "rect": [
+          237,
+          179,
+          23,
+          8
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 11
+      },
+      {
+        "rect": [
+          261,
+          177,
+          20,
+          10
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 12
+      },
+      {
+        "rect": [
+          282,
+          178,
+          20,
+          9
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 13
+      },
+      {
+        "rect": [
+          303,
+          177,
+          18,
+          10
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 14
+      },
+      {
+        "rect": [
+          322,
+          173,
+          16,
+          14
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 15
+      },
+      {
+        "rect": [
+          339,
+          166,
+          14,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 16
+      },
+      {
+        "rect": [
+          354,
+          166,
+          12,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 17
+      }
+    ],
+    "dizzy_sick": [
+      {
+        "rect": [
+          1,
+          188,
+          12,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 0
+      },
+      {
+        "rect": [
+          14,
+          188,
+          11,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 1
+      },
+      {
+        "rect": [
+          26,
+          188,
+          11,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 2
+      },
+      {
+        "rect": [
+          38,
+          189,
+          13,
+          20
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 3
+      },
+      {
+        "rect": [
+          52,
+          190,
+          12,
+          19
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 4
+      },
+      {
+        "rect": [
+          65,
+          188,
+          18,
+          21
+        ],
+        "row": 0,
+        "markers": [
+          "loop"
+        ],
+        "index": 5
+      },
+      {
+        "rect": [
+          84,
+          188,
+          18,
+          21
+        ],
+        "row": 0,
+        "markers": [
+          "loop"
+        ],
+        "index": 6
+      },
+      {
+        "rect": [
+          103,
+          188,
+          20,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 7
+      },
+      {
+        "rect": [
+          124,
+          188,
+          17,
+          21
+        ],
+        "row": 0,
+        "markers": [
+          "still"
+        ],
+        "index": 8
+      },
+      {
+        "rect": [
+          142,
+          188,
+          11,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 9
+      },
+      {
+        "rect": [
+          154,
+          188,
+          12,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 10
+      },
+      {
+        "rect": [
+          167,
+          188,
+          11,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 11
+      },
+      {
+        "rect": [
+          179,
+          189,
+          13,
+          20
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 12
+      },
+      {
+        "rect": [
+          193,
+          190,
+          12,
+          19
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 13
+      },
+      {
+        "rect": [
+          206,
+          190,
+          9,
+          19
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 14
+      },
+      {
+        "rect": [
+          216,
+          191,
+          8,
+          18
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 15
+      },
+      {
+        "rect": [
+          225,
+          192,
+          9,
+          17
+        ],
+        "row": 0,
+        "markers": [
+          "still"
+        ],
+        "index": 16
+      },
+      {
+        "rect": [
+          235,
+          192,
+          11,
+          17
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 17
+      },
+      {
+        "rect": [
+          247,
+          192,
+          12,
+          17
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 18
+      },
+      {
+        "rect": [
+          260,
+          192,
+          11,
+          17
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 19
+      },
+      {
+        "rect": [
+          272,
+          192,
+          12,
+          17
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 20
+      },
+      {
+        "rect": [
+          285,
+          192,
+          14,
+          17
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 21
+      },
+      {
+        "rect": [
+          300,
+          192,
+          15,
+          17
+        ],
+        "row": 0,
+        "markers": [
+          "still"
+        ],
+        "index": 22
+      },
+      {
+        "rect": [
+          316,
+          191,
+          14,
+          18
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 23
+      },
+      {
+        "rect": [
+          331,
+          189,
+          15,
+          20
+        ],
+        "row": 0,
+        "markers": [
+          "loop"
+        ],
+        "index": 24
+      },
+      {
+        "rect": [
+          347,
+          189,
+          15,
+          20
+        ],
+        "row": 0,
+        "markers": [
+          "loop"
+        ],
+        "index": 25
+      },
+      {
+        "rect": [
+          363,
+          189,
+          15,
+          20
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 26
+      },
+      {
+        "rect": [
+          379,
+          190,
+          15,
+          19
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 27
+      },
+      {
+        "rect": [
+          1,
+          210,
+          12,
+          21
+        ],
+        "row": 1,
+        "markers": [],
+        "index": 28
+      },
+      {
+        "rect": [
+          14,
+          210,
+          11,
+          21
+        ],
+        "row": 1,
+        "markers": [],
+        "index": 29
+      }
+    ],
+    "ready_to_sleep": [
+      {
+        "rect": [
+          1,
+          254,
+          12,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 0
+      },
+      {
+        "rect": [
+          14,
+          254,
+          14,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 1
+      },
+      {
+        "rect": [
+          29,
+          254,
+          11,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 2
+      },
+      {
+        "rect": [
+          41,
+          254,
+          11,
+          21
+        ],
+        "row": 0,
+        "markers": [
+          "loop"
+        ],
+        "index": 3
+      },
+      {
+        "rect": [
+          53,
+          254,
+          11,
+          21
+        ],
+        "row": 0,
+        "markers": [
+          "loop"
+        ],
+        "index": 4
+      }
+    ],
+    "sleep_transition": [
+      {
+        "rect": [
+          2,
+          290,
+          29,
+          5
+        ],
+        "row": 0,
+        "markers": [
+          "still"
+        ],
+        "index": 0
+      },
+      {
+        "rect": [
+          32,
+          288,
+          25,
+          7
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 1
+      },
+      {
+        "rect": [
+          58,
+          286,
+          23,
+          9
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 2
+      },
+      {
+        "rect": [
+          82,
+          285,
+          18,
+          10
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 3
+      },
+      {
+        "rect": [
+          101,
+          280,
+          16,
+          15
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 4
+      },
+      {
+        "rect": [
+          118,
+          278,
+          14,
+          17
+        ],
+        "row": 0,
+        "markers": [
+          "still"
+        ],
+        "index": 5
+      },
+      {
+        "rect": [
+          133,
+          278,
+          12,
+          17
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 6
+      },
+      {
+        "rect": [
+          146,
+          277,
+          13,
+          18
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 7
+      },
+      {
+        "rect": [
+          160,
+          274,
+          13,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 8
+      },
+      {
+        "rect": [
+          174,
+          274,
+          12,
+          21
+        ],
+        "row": 0,
+        "markers": [
+          "still"
+        ],
+        "index": 9
+      },
+      {
+        "rect": [
+          187,
+          274,
+          14,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 10
+      },
+      {
+        "rect": [
+          202,
+          274,
+          14,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 11
+      },
+      {
+        "rect": [
+          217,
+          274,
+          14,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 12
+      },
+      {
+        "rect": [
+          232,
+          274,
+          15,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 13
+      },
+      {
+        "rect": [
+          248,
+          274,
+          15,
+          21
+        ],
+        "row": 0,
+        "markers": [
+          "still"
+        ],
+        "index": 14
+      },
+      {
+        "rect": [
+          264,
+          274,
+          15,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 15
+      },
+      {
+        "rect": [
+          280,
+          274,
+          14,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 16
+      },
+      {
+        "rect": [
+          295,
+          274,
+          14,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 17
+      },
+      {
+        "rect": [
+          310,
+          274,
+          14,
+          21
+        ],
+        "row": 0,
+        "markers": [],
+        "index": 18
+      }
+    ],
+    "sleep": [
+      {
+        "rect": [
+          2,
+          314,
+          32,
+          5
+        ],
+        "row": 0,
+        "markers": [
+          "loop"
+        ],
+        "index": 0
+      },
+      {
+        "rect": [
+          35,
+          306,
+          32,
+          13
+        ],
+        "row": 0,
+        "markers": [
+          "loop"
+        ],
+        "index": 1
+      },
+      {
+        "rect": [
+          68,
+          305,
+          32,
+          14
+        ],
+        "row": 0,
+        "markers": [
+          "loop"
+        ],
+        "index": 2
+      },
+      {
+        "rect": [
+          101,
+          304,
+          32,
+          15
+        ],
+        "row": 0,
+        "markers": [
+          "loop"
+        ],
+        "index": 3
+      },
+      {
+        "rect": [
+          134,
+          303,
+          32,
+          16
+        ],
+        "row": 0,
+        "markers": [
+          "loop"
+        ],
+        "index": 4
+      },
+      {
+        "rect": [
+          167,
+          302,
+          32,
+          17
+        ],
+        "row": 0,
+        "markers": [
+          "loop"
+        ],
+        "index": 5
+      },
+      {
+        "rect": [
+          200,
+          301,
+          33,
+          18
+        ],
+        "row": 0,
+        "markers": [
+          "loop"
+        ],
+        "index": 6
+      },
+      {
+        "rect": [
+          235,
+          300,
+          33,
+          19
+        ],
+        "row": 0,
+        "markers": [
+          "loop"
+        ],
+        "index": 7
+      },
+      {
+        "rect": [
+          269,
+          299,
+          33,
+          20
+        ],
+        "row": 0,
+        "markers": [
+          "loop"
+        ],
+        "index": 8
+      },
+      {
+        "rect": [
+          2,
+          320,
+          33,
+          21
+        ],
+        "row": 1,
+        "markers": [
+          "loop"
+        ],
+        "index": 9
+      },
+      {
+        "rect": [
+          36,
+          320,
+          33,
+          22
+        ],
+        "row": 1,
+        "markers": [
+          "loop"
+        ],
+        "index": 10
+      },
+      {
+        "rect": [
+          70,
+          320,
+          33,
+          23
+        ],
+        "row": 1,
+        "markers": [
+          "loop"
+        ],
+        "index": 11
+      },
+      {
+        "rect": [
+          104,
+          320,
+          33,
+          24
+        ],
+        "row": 1,
+        "markers": [
+          "loop"
+        ],
+        "index": 12
+      },
+      {
+        "rect": [
+          138,
+          320,
+          33,
+          25
+        ],
+        "row": 1,
+        "markers": [
+          "loop"
+        ],
+        "index": 13
+      },
+      {
+        "rect": [
+          172,
+          320,
+          33,
+          26
+        ],
+        "row": 1,
+        "markers": [
+          "loop"
+        ],
+        "index": 14
+      },
+      {
+        "rect": [
+          206,
+          320,
+          33,
+          27
+        ],
+        "row": 1,
+        "markers": [
+          "loop"
+        ],
+        "index": 15
+      },
+      {
+        "rect": [
+          240,
+          320,
+          33,
+          28
+        ],
+        "row": 1,
+        "markers": [
+          "loop"
+        ],
+        "index": 16
+      },
+      {
+        "rect": [
+          274,
+          320,
+          33,
+          29
+        ],
+        "row": 1,
+        "markers": [
+          "loop"
+        ],
+        "index": 17
+      },
+      {
+        "rect": [
+          308,
+          320,
+          33,
+          30
+        ],
+        "row": 1,
+        "markers": [
+          "loop"
+        ],
+        "index": 18
+      },
+      {
+        "rect": [
+          2,
+          342,
+          33,
+          31
+        ],
+        "row": 2,
+        "markers": [
+          "loop"
+        ],
+        "index": 19
+      },
+      {
+        "rect": [
+          36,
+          343,
+          33,
+          32
+        ],
+        "row": 2,
+        "markers": [
+          "loop"
+        ],
+        "index": 20
+      },
+      {
+        "rect": [
+          70,
+          344,
+          33,
+          33
+        ],
+        "row": 2,
+        "markers": [
+          "loop"
+        ],
+        "index": 21
+      },
+      {
+        "rect": [
+          104,
+          345,
+          33,
+          33
+        ],
+        "row": 2,
+        "markers": [
+          "loop"
+        ],
+        "index": 22
+      },
+      {
+        "rect": [
+          138,
+          346,
+          33,
+          33
+        ],
+        "row": 2,
+        "markers": [
+          "loop"
+        ],
+        "index": 23
+      },
+      {
+        "rect": [
+          172,
+          347,
+          33,
+          33
+        ],
+        "row": 2,
+        "markers": [
+          "loop"
+        ],
+        "index": 24
+      },
+      {
+        "rect": [
+          206,
+          348,
+          33,
+          33
+        ],
+        "row": 2,
+        "markers": [
+          "loop"
+        ],
+        "index": 25
+      },
+      {
+        "rect": [
+          240,
+          349,
+          33,
+          33
+        ],
+        "row": 2,
+        "markers": [
+          "loop"
+        ],
+        "index": 26
+      },
+      {
+        "rect": [
+          274,
+          350,
+          33,
+          33
+        ],
+        "row": 2,
+        "markers": [
+          "loop"
+        ],
+        "index": 27
+      },
+      {
+        "rect": [
+          308,
+          351,
+          33,
+          33
+        ],
+        "row": 2,
+        "markers": [
+          "loop"
+        ],
+        "index": 28
+      },
+      {
+        "rect": [
+          2,
+          374,
+          33,
+          33
+        ],
+        "row": 3,
+        "markers": [
+          "loop"
+        ],
+        "index": 29
+      },
+      {
+        "rect": [
+          36,
+          376,
+          33,
+          33
+        ],
+        "row": 3,
+        "markers": [
+          "loop"
+        ],
+        "index": 30
+      },
+      {
+        "rect": [
+          70,
+          378,
+          33,
+          33
+        ],
+        "row": 3,
+        "markers": [
+          "loop"
+        ],
+        "index": 31
+      }
+    ]
+  },
+  "colors": {
+    "background": "#008573",
+    "loop": "#00b7ef",
+    "still": "#ed1c24",
+    "reverse": "#6f3198"
+  },
+  "notes": [
+    "All rects are interiors of white/black cells; no colored outlines; coordinates are [x,y,w,h].",
+    "Normal foreground black; lower sleep sequence uses white foreground on black.",
+    "PNG has no timing metadata or 32x32-frame offsets.",
+    "No WALK, ROLL, SCRATCH HEAD or WAKE UP literal label. ITCH HEAD is the head-scratching row, CUBE TURN shows rolling/tumbling.",
+    "Row y121..141 has 8 frames with no label; do not confidently present it as MAD. MAD labeled row has 18 frames.",
+    "Sleep transition is physically ordered left-to-right lying-to-standing; START is drawn at right, and END in purple denotes reverse. Sleep descent should reverse the physical order.",
+    "Native idle is 12x21: a bottom-centered 32x32 placement is x=10,y=11. This is an alignment convention, not recoverable authentic per-frame offsets. Prefer GIF32x32 positions when supplied.",
+    "No antialias or smoothing; only exact source foreground pixels. Do not scale or redraw the body differently."
+  ],
+  "labels": {
+    "idle": "IDLE",
+    "idle2": "IDLE 2",
+    "stretch": "STRETCH",
+    "sit": "SIT",
+    "mad": "MAD",
+    "unlabeled_row_121": null,
+    "itch_head": "ITCH HEAD",
+    "cube_turn": "CUBE TURN",
+    "dizzy_sick": "DIZZY/SICK",
+    "ready_to_sleep": "READY TO SLEEP",
+    "sleep_transition": "START / [END]",
+    "sleep": null
+  }
+}

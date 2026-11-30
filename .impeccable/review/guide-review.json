@@ -1,0 +1,76 @@
+{
+  "date": "2026-11-09",
+  "surface": "glyph/index.html",
+  "character": "moving probe; not Stick",
+  "localModel": "qwen2.5:7b",
+  "providerTestedReal": true,
+  "speechSynthesis": {
+    "localSpanishVoiceAvailable": true,
+    "browserEndEventObserved": true,
+    "auditoryQualityVerified": false
+  },
+  "microphoneTestedReal": false,
+  "dictationTestedReal": false,
+  "glyphHardwareTested": false,
+  "tests": {
+    "command": "node --test tests/glyph-guide.test.cjs tests/glyph-guide-lifecycle.test.cjs android/tests/bundle.test.cjs",
+    "passed": 17,
+    "audioLifecycleUsesDoubles": true
+  },
+  "visual": {
+    "method": "cua_repl browser inspection",
+    "captures": [
+      "guide-desktop.png",
+      "guide-mobile.png",
+      "guide-mobile-controls.png",
+      "guide-response-grid.png"
+    ],
+    "mobile": "same-origin iframe 360x680; not a device",
+    "reviewDisposition": "ship",
+    "reviewScope": "both material findings resolved: microphone status and assistant-name contrast"
+  },
+  "android": {
+    "apk": "app/build/outputs/apk/debug/app-debug.apk",
+    "bytes": 3315130,
+    "delivery": "app/build/outputs/delivery/Stick-0.2.0-debug.apk",
+    "sha256": "5a4aae5328c462be5db26c6d43140b2482dd9de8a5760c49cd978867b27f853a",
+    "signature": [
+      "Verifies",
+      "Verified using v1 scheme (JAR signing): false",
+      "Verified using v2 scheme (APK Signature Scheme v2): true",
+      "Verified using v3 scheme (APK Signature Scheme v3): false",
+      "Verified using v3.1 scheme (APK Signature Scheme v3.1): false",
+      "Verified using v4 scheme (APK Signature Scheme v4): false",
+      "Verified for SourceStamp: false",
+      "Number of signers: 1"
+    ],
+    "zipAlignment": true,
+    "package": "com.stick.pet",
+    "version": "0.2.0",
+    "minSdk": 33,
+    "targetSdk": 36,
+    "permissions": [],
+    "verifiedWebAssets": 21,
+    "glyphAodServicePackaged": false,
+    "widgetPackaged": true,
+    "lint": [
+      {
+        "id": "AndroidGradlePluginVersion",
+        "severity": "Warning",
+        "message": "A newer version of Gradle than 8.14.3 is available: 8.14.6"
+      },
+      {
+        "id": "GradleDependency",
+        "severity": "Warning",
+        "message": "A newer version of androidx.webkit:webkit than 1.14.0 is available: 1.18.0"
+      }
+    ],
+    "deviceTested": false
+  },
+  "limitations": [
+    "Web guide only; no hardware control",
+    "Ollama runs on this computer, not on phone",
+    "Voice input requires browser on-device recognition already installed",
+    "Speech animation uses approximate rhythm, not synthesized-audio amplitude"
+  ]
+}

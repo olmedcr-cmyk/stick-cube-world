@@ -1,0 +1,78 @@
+{
+  "version": "0.1.2",
+  "date": "2026-11-09",
+  "sourceReference": "assets/imported/gif-data.js / scratch_head.frames[0]",
+  "visualReview": {
+    "method": "Navegador integrado, revisión visual mediante cua_repl",
+    "states": [
+      "idle",
+      "walk",
+      "sleep",
+      "grid on",
+      "grid off",
+      "pause"
+    ],
+    "screenshot": ".impeccable/review/glyph-v012-idle.png",
+    "responsiveMatrixRepeated": false
+  },
+  "tests": {
+    "command": "node --test tests/glyph.test.cjs android/tests/bundle.test.cjs",
+    "passed": 14,
+    "failed": 0,
+    "nativeJavaParity": true,
+    "stanceAndLegSeparation": true,
+    "turnContinuity": true
+  },
+  "build": {
+    "command": "./gradlew --no-daemon assembleDebug lintDebug",
+    "result": "BUILD SUCCESSFUL",
+    "lintErrors": 0,
+    "lintWarnings": 3
+  },
+  "apk": {
+    "apk": "app/build/outputs/apk/debug/app-debug.apk",
+    "bytes": 3400229,
+    "delivery": "app/build/outputs/delivery/Stick-Glyph-0.1.2-debug.apk",
+    "sha256": "18778df55d8071130d0d7696ecaf9a97f2d06ce735a607f39690741f84ed388c",
+    "signature": [
+      "Verifies",
+      "Verified using v1 scheme (JAR signing): false",
+      "Verified using v2 scheme (APK Signature Scheme v2): true",
+      "Verified using v3 scheme (APK Signature Scheme v3): false",
+      "Verified using v3.1 scheme (APK Signature Scheme v3.1): false",
+      "Verified using v4 scheme (APK Signature Scheme v4): false",
+      "Verified for SourceStamp: false",
+      "Number of signers: 1"
+    ],
+    "zipAlignment": true,
+    "package": "com.stick.pet",
+    "version": "0.1.2",
+    "minSdk": 33,
+    "targetSdk": 36,
+    "permissions": [
+      "uses-permission: name='com.nothing.ketchum.permission.ENABLE'"
+    ],
+    "verifiedWebAssets": 25,
+    "glyphAodServicePackaged": true,
+    "widgetPackaged": true,
+    "lint": [
+      {
+        "id": "AndroidGradlePluginVersion",
+        "severity": "Warning",
+        "message": "A newer version of Gradle than 8.14.3 is available: 8.14.6"
+      },
+      {
+        "id": "GradleDependency",
+        "severity": "Warning",
+        "message": "A newer version of androidx.webkit:webkit than 1.14.0 is available: 1.18.0"
+      },
+      {
+        "id": "ExportedService",
+        "severity": "Warning",
+        "message": "Exported service does not require permission"
+      }
+    ],
+    "deviceTested": false
+  },
+  "hardwareTested": false
+}

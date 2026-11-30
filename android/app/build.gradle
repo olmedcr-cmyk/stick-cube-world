@@ -1,0 +1,47 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.stick.pet'
+    compileSdk 36
+    buildToolsVersion '36.0.0'
+    defaultConfig {
+        applicationId 'com.stick.pet'
+        // Se mantiene Android 13 como mínimo para el contenedor ya validado.
+        minSdk 33
+        targetSdk 36
+        versionCode 4
+        versionName '0.2.0'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    sourceSets {
+        main.assets.srcDir layout.buildDirectory.dir('generated/stickAssets')
+        main.res.srcDir layout.buildDirectory.dir('generated/stickRes')
+        // El experimento anterior se conserva en fuentes, pero no se empaqueta.
+        main.java.exclude 'com/stick/pet/glyph/**'
+    }
+    buildTypes {
+        release { minifyEnabled false }
+    }
+    lint { abortOnError true }
+}
+
+dependencies {
+    implementation 'androidx.webkit:webkit:1.14.0'
+}
+
+// Las fuentes web se empaquetan al compilar; no se mantiene una segunda copia.
+def bundleStick = tasks.register('bundleStick', Exec) {
+    workingDir rootProject.projectDir.parentFile
+    commandLine 'node', 'tools/bundle_android.cjs'
+    inputs.files(fileTree(rootProject.projectDir.parentFile) {
+        include '*.js', 'index.html', 'single.css', 'assets/imported/gif-data.js'
+        include 'tools/bundle_android.cjs', 'android/web/**'
+    })
+    outputs.dir layout.buildDirectory.dir('generated/stickAssets')
+    outputs.dir layout.buildDirectory.dir('generated/stickRes')
+}
+tasks.named('preBuild').configure { dependsOn bundleStick }
+

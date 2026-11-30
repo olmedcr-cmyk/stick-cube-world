@@ -1,0 +1,185 @@
+{
+  "browser": "Chrome real",
+  "scenes": [
+    {
+      "kind": "greet",
+      "hash": "4c0d2bfa",
+      "actors": [
+        {
+          "id": "stick",
+          "x": 46,
+          "top": 38,
+          "variant": "stick"
+        },
+        {
+          "id": "pip",
+          "x": 82,
+          "top": 38,
+          "variant": "pip"
+        }
+      ],
+      "objects": []
+    },
+    {
+      "kind": "visit",
+      "hash": "78ecb64e",
+      "actors": [
+        {
+          "id": "stick",
+          "x": 90,
+          "top": 38,
+          "variant": "stick"
+        },
+        {
+          "id": "pip",
+          "x": 112,
+          "top": 38,
+          "variant": "pip"
+        }
+      ],
+      "objects": []
+    },
+    {
+      "kind": "ball",
+      "hash": "e28ad497",
+      "actors": [
+        {
+          "id": "stick",
+          "x": 46,
+          "top": 38,
+          "variant": "stick"
+        },
+        {
+          "id": "pip",
+          "x": 82,
+          "top": 38,
+          "variant": "pip"
+        }
+      ],
+      "objects": [
+        {
+          "type": "ball",
+          "x": 64,
+          "y": 37,
+          "owner": null
+        }
+      ]
+    },
+    {
+      "kind": "high_five",
+      "hash": "4d2944ae",
+      "actors": [
+        {
+          "id": "stick",
+          "x": 56,
+          "top": 38,
+          "variant": "stick"
+        },
+        {
+          "id": "pip",
+          "x": 72,
+          "top": 38,
+          "variant": "pip"
+        }
+      ],
+      "objects": []
+    },
+    {
+      "kind": "tug",
+      "hash": "396c7c40",
+      "actors": [
+        {
+          "id": "stick",
+          "x": 44,
+          "top": 38,
+          "variant": "stick"
+        },
+        {
+          "id": "pip",
+          "x": 80,
+          "top": 38,
+          "variant": "pip"
+        }
+      ],
+      "objects": [
+        {
+          "type": "rope",
+          "x": 62,
+          "y": 49,
+          "owner": null
+        }
+      ]
+    },
+    {
+      "kind": "help",
+      "hash": "be5f128a",
+      "actors": [
+        {
+          "id": "stick",
+          "x": 57,
+          "top": 38,
+          "variant": "stick"
+        },
+        {
+          "id": "pip",
+          "x": 79,
+          "top": 38,
+          "variant": "pip"
+        }
+      ],
+      "objects": [
+        {
+          "type": "box",
+          "x": 68,
+          "y": 54,
+          "owner": null
+        }
+      ]
+    },
+    {
+      "kind": "gift",
+      "hash": "c15d1e00",
+      "actors": [
+        {
+          "id": "stick",
+          "x": 53,
+          "top": 38,
+          "variant": "stick"
+        },
+        {
+          "id": "pip",
+          "x": 75,
+          "top": 38,
+          "variant": "pip"
+        }
+      ],
+      "objects": [
+        {
+          "type": "gift",
+          "x": 65,
+          "y": 45,
+          "owner": null
+        }
+      ]
+    },
+    {
+      "kind": "dance",
+      "hash": "96e8e57f",
+      "actors": [
+        {
+          "id": "stick",
+          "x": 46,
+          "top": 37,
+          "variant": "stick"
+        },
+        {
+          "id": "pip",
+          "x": 82,
+          "top": 38,
+          "variant": "pip"
+        }
+      ],
+      "objects": []
+    }
+  ]
+}

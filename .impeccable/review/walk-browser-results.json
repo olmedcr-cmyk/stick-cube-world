@@ -1,0 +1,131 @@
+{
+  "ok": true,
+  "browser": "Chrome real",
+  "checks": [
+    "visitas en ambas direcciones: pasos visibles, apoyo fijo y vuelta a casa",
+    "pausa conserva exactamente pose, posición y píxeles a mitad de paso",
+    "paseo individual y puertas laterales siguen animados y llegan a destino",
+    "lienzo 2:1 nítido en escritorio y móvil, sin desbordamiento",
+    "se generan película y ocho fases del paso desde el lienzo del producto",
+    "Chrome no registra errores de JavaScript"
+  ],
+  "failures": [],
+  "errors": [],
+  "captures": [
+    "walk-desktop.png",
+    "walk-mobile.png"
+  ],
+  "artifacts": [
+    "walk-contact.png",
+    "walk-visit.gif"
+  ],
+  "visits": [
+    {
+      "initiator": 0,
+      "sampledFrames": 145,
+      "walkingFrames": 144,
+      "returned": [
+        {
+          "id": "stick",
+          "x": 24,
+          "room": 0
+        },
+        {
+          "id": "pip",
+          "x": 104,
+          "room": 1
+        }
+      ]
+    },
+    {
+      "initiator": 1,
+      "sampledFrames": 145,
+      "walkingFrames": 144,
+      "returned": [
+        {
+          "id": "stick",
+          "x": 24,
+          "room": 0
+        },
+        {
+          "id": "pip",
+          "x": 104,
+          "room": 1
+        }
+      ]
+    }
+  ],
+  "individual": [
+    {
+      "action": "motion",
+      "duration": 0.88,
+      "frames": 7,
+      "world": {
+        "column": 1,
+        "row": 1,
+        "columns": 3,
+        "rows": 3
+      },
+      "finalAction": "idle"
+    },
+    {
+      "action": "door_right",
+      "duration": 4.6,
+      "frames": 8,
+      "world": {
+        "column": 2,
+        "row": 1,
+        "columns": 3,
+        "rows": 3
+      },
+      "finalAction": "idle"
+    },
+    {
+      "action": "door_left",
+      "duration": 4.6,
+      "frames": 8,
+      "world": {
+        "column": 0,
+        "row": 1,
+        "columns": 3,
+        "rows": 3
+      },
+      "finalAction": "idle"
+    }
+  ],
+  "strideSamples": [
+    {
+      "x": 24,
+      "time": 0
+    },
+    {
+      "x": 25.5,
+      "time": 0.06818181818181818
+    },
+    {
+      "x": 27,
+      "time": 0.13636363636363635
+    },
+    {
+      "x": 28.5,
+      "time": 0.20454545454545453
+    },
+    {
+      "x": 30,
+      "time": 0.2727272727272727
+    },
+    {
+      "x": 31.5,
+      "time": 0.3409090909090909
+    },
+    {
+      "x": 33,
+      "time": 0.40909090909090906
+    },
+    {
+      "x": 34.5,
+      "time": 0.47727272727272724
+    }
+  ],
+  "filmFrames": 156
+}

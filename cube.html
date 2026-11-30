@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e8ebdf">
+  <title>Cube World · Stickman</title>
+  <link rel="stylesheet" href="styles.css?v=activities1">
+  <script src="sheet-data.js?v=source2" defer></script>
+  <script src="assets/imported/gif-data.js?v=source2" defer></script>
+  <script src="activities.js?v=blinds2" defer></script>
+  <script src="sprites.js?v=activities1" defer></script>
+  <script src="simulation.js?v=blinds2" defer></script>
+  <script src="app.js?v=blinds2" defer></script>
+</head>
+<body>
+  <header class="page-header">
+    <a class="wordmark" href="#" aria-label="Cube World, inicio">cube<span>world</span><i aria-hidden="true"></i></a>
+    <p>Pequeños personajes.<br>Un mundo compartido.</p>
+    <a class="atlas-link" href="#sprites">Explorar los sprites <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a>
+  </header>
+  <main>
+    <section class="playground" aria-label="Cube World interactivo">
+      <div class="stage-heading"><h1>La vida, en un cubo.</h1><p>Una recreación de Cube World de Radica.</p></div>
+      <div class="cube-stage" id="cube-stage">
+        <article class="cube cube-red" aria-label="Cubo rojo">
+          <div class="cube-top" aria-hidden="true"><span>CUBE WORLD</span><div class="contacts"><i></i><i></i><i></i></div></div>
+          <div class="cube-front">
+            <div class="bezel"><div class="lcd"><canvas id="screen-0" width="32" height="32" role="img" aria-label="Pantalla del cubo rojo, stickman animado"></canvas></div><div class="bezel-label" aria-hidden="true">STICK</div></div>
+            <div class="hardware-controls"><button data-action="scratch_head" title="Rascarse la cabeza" aria-label="Rascarse la cabeza"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 13-4-3m4 3 4-5m-4 5v5m0-5 6 3m1-13 3 3m0-4 3 3"/></svg></button><button data-action="stretch" title="Estirarse" aria-label="Estirar a los personajes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 17c0-12 12-12 12 0m-5-4 5 5 3-5"/></svg></button><button data-action="mad" title="Enfadarse" aria-label="Ver la animación de enfado"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17V5l10-2v12M9 8l10-2"/><ellipse cx="6" cy="18" rx="3" ry="2"/><ellipse cx="16" cy="16" rx="3" ry="2"/></svg></button></div>
+          </div>
+          <div class="cube-side" aria-hidden="true"><i></i><i></i><i></i></div>
+        </article>
+        <article class="cube cube-orange" aria-label="Cubo naranja">
+          <div class="cube-top" aria-hidden="true"><span>CUBE WORLD</span><div class="contacts"><i></i><i></i><i></i></div></div>
+          <div class="cube-front">
+            <div class="bezel"><div class="lcd"><canvas id="screen-1" width="32" height="32" role="img" aria-label="Pantalla del cubo naranja, stickman animado"></canvas></div><div class="bezel-label" aria-hidden="true">STICK</div></div>
+            <div class="hardware-controls"><button data-action="wake_up" title="Despertar" aria-label="Despertar a los personajes"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="13" cy="4" r="2"/><path d="m12 8-3 6-4 2m7-8 3 5 4 1m-7-6-1 9-4 5m4-5 6 5"/></svg></button><button data-action="sit" title="Sentarse" aria-label="Sentar a los personajes"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="4" r="2"/><path d="M9 8v7h7v6M5 11v7h7"/></svg></button><button data-action="sleep" title="Dormir" aria-label="Dormir a los personajes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11v9m0-4h18v4M4 12h17v4M13 3h6l-6 5h6"/></svg></button></div>
+          </div>
+          <div class="cube-side" aria-hidden="true"><i></i><i></i><i></i></div>
+        </article>
+      </div>
+      <div class="connection-status" id="connection-status" role="status"><span class="status-light"></span><span id="status-label">Conectados · pueden visitarse</span></div>
+      <div class="main-controls">
+        <button id="connect" class="button button-outline" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="8" height="12" rx="2"/><rect x="14" y="6" width="8" height="12" rx="2"/><path d="M10 12h4"/></svg><span>Separar cubos</span></button>
+        <button id="visit" class="button button-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h16m-5-5 5 5-5 5"/></svg>Ir de visita</button>
+        <button id="pause" class="icon-button" aria-label="Pausar animación" title="Pausar animación" aria-pressed="false"><svg id="pause-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg></button>
+        <button id="reset" class="icon-button" aria-label="Reiniciar personajes" title="Reiniciar personajes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1 8M4 4v6h6"/></svg></button>
+      </div>
+      <p class="play-hint">Prueba los botones de cada cubo. <span>O deja que hagan su vida.</span></p>
+      <div class="activity-controls" role="group" aria-label="Actividades de los personajes">
+        <button data-action="bike">Andar en bici</button>
+        <button data-action="juggle">Malabares</button>
+        <button data-action="bed_jump">Saltar en la cama</button>
+        <button data-action="stairs">Subir escaleras</button>
+        <button data-action="close_blinds" id="room-blinds">Cerrar persiana</button>
+        <button data-action="lights_off" id="room-light">Apagar la luz</button>
+      </div>
+      <p class="activity-status" id="activity-status" role="status" aria-live="polite">Elige algo que hacer.</p>
+    </section>
+    <section class="behavior-bar" aria-label="Comportamiento de los personajes">
+      <label class="switch-label"><input type="checkbox" id="auto" checked><span class="switch" aria-hidden="true"></span>Vida autónoma</label>
+      <button id="shake" class="text-button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 8-2 4 2 4m18-8 2 4-2 4"/><rect x="7" y="5" width="10" height="14" rx="2" transform="rotate(12 12 12)"/></svg>Agitar cubos</button>
+      <label class="speed-label" for="speed">Velocidad <select id="speed"><option value="0.5">0,5×</option><option value="1" selected>1×</option><option value="2">2×</option></select></label>
+    </section>
+    <section class="sprite-section" id="sprites" aria-labelledby="sprites-title">
+      <div class="sprite-heading"><div><h2 id="sprites-title">El pequeño protagonista.</h2><p>Tus sprites originales y seis nuevas escenas para jugar.</p></div><div class="download-controls"><button id="download-png" class="button button-outline">Descargar PNG <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg></button><button id="download-json" class="text-button">JSON</button></div></div>
+      <div class="sprite-tabs" role="group" aria-label="Elegir una animación" id="sprite-tabs"></div>
+      <div class="sprite-viewer"><div class="sprite-preview"><canvas id="sprite-preview" width="32" height="32" role="img" aria-label="Vista previa de la animación seleccionada"></canvas><span id="preview-label">Rascarse la cabeza</span></div><div class="sprite-strip-container"><canvas id="sprite-strip" role="img" aria-label="Fotogramas de la animación seleccionada"></canvas><div class="strip-labels" id="strip-labels" aria-hidden="true"></div></div></div>
+      <div class="sprite-caption"><p id="sprite-info">19 fotogramas · 32 × 32 px · tiempos del GIF</p><span id="source-kind">GIF ORIGINAL</span></div>
+      <div class="source-controls"><button id="play-selected" class="button button-dark">Ver en los cubos</button><a id="source-link" href="assets/reference/scratch-head.gif" target="_blank" rel="noopener">Ver archivo fuente</a></div>
+      <details class="source-note" id="provenance"><summary>Procedencia y reproducción</summary><p>Las doce secuencias originales se extraen del PNG y los cuatro GIF que aportaste, conservando los píxeles del personaje. Los GIF de rascarse la cabeza, estirarse, dormir y despertar conservan además sus posiciones y tiempos originales en 32 × 32 píxeles. Dormir mantiene el fondo oscuro.</p><p>Los recortes del sheet se centran y apoyan abajo. El PNG no contiene tiempos: se reproducen a 110 ms por fotograma, con pausas de 440 ms donde indica STILL. La fila sin etiqueta se llama «Gesto alterno».</p><p>Bici, malabares, cama, escaleras, persianas y luz son seis escenas creadas para esta recreación. Reutilizan la cabeza y el torso del personaje, con nuevas articulaciones y objetos en píxeles. Sus tiempos, las visitas y la vida autónoma son propios del prototipo; no son animaciones recuperadas del firmware. El PNG exportado agrupa todas las celdas; el JSON guarda coordenadas, duración y procedencia.</p></details>
+    </section>
+  </main>
+  <footer><span>Cube World · Stickman</span><span>Recreación independiente · funciona sin conexión</span><a href="#">Volver a los cubos ↑</a></footer>
+  <p class="sr-only" id="announcement" role="status" aria-live="polite"></p>
+  <noscript>Activa JavaScript para animar los cubos y exportar los sprites.</noscript>
+</body>
+</html>

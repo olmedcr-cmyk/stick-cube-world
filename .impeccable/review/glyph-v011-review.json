@@ -1,0 +1,19 @@
+{
+  "version": "0.1.1",
+  "reference": "assets/imported/gif-data.js · scratch_head, primer fotograma",
+  "visualReview": {
+    "surface": "navegador integrado",
+    "poses": [
+      "idle",
+      "walk",
+      "sleep"
+    ],
+    "capture": "glyph-v011-idle.png",
+    "hardwareTested": false
+  },
+  "unitTests": {
+    "passed": 14
+  },
+  "androidBuild": "assembleDebug lintDebug: correcto, 0 errores y 3 advertencias",
+  "apkVerification": "app/build/reports/apk-verification.json"
+}

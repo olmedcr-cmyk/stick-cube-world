@@ -1,0 +1,134 @@
+:root {
+  color-scheme: light;
+  --paper: #f3f1e8;
+  --ink: #303b32;
+  --muted: #656c5e;
+  --line: #d6d9ca;
+  --sage: #cbd7b8;
+  --sage-deep: #5b7350;
+  --sage-soft: #e4e8d9;
+  --focus: #28577a;
+  --world-size: 288px;
+  --case: #f2562b;
+  --case-deep: #c53d17;
+  --black: #141414;
+  --spark: #ffd83d;
+  font-family: 'Trebuchet MS', Arial, sans-serif;
+  font-synthesis: none;
+  background: var(--paper);
+  color: var(--ink);
+  accent-color: var(--sage-deep);
+  scrollbar-color: #b4bda7 var(--paper);
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; }
+button, input, select { font: inherit; }
+button, input, select, a, summary { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+button { cursor: pointer; color: inherit; }
+button:disabled { opacity: .45; cursor: not-allowed; }
+button, input, select, a, summary { outline-offset: 4px; }
+button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px solid var(--focus); }
+a { color: inherit; text-underline-offset: 4px; }
+input { caret-color: var(--ink); }
+::selection { background: var(--sage); color: var(--ink); }
+
+/* Un juguete: carcasa de color, bisel negro, tres botones y una barra corta. */
+.companion { min-height: 100svh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; padding: 32px 16px; }
+.toy { padding: 14px 14px 16px; border-radius: 30px; background: var(--case); box-shadow: inset 0 -6px 0 var(--case-deep); }
+.bezel { padding: 12px; border-radius: 18px; background: var(--black); }
+.single-world { position: relative; width: var(--world-size); background: var(--sage); aspect-ratio: 1; overflow: hidden; border-radius: 4px; --grid-columns: 48; --grid-rows: 48; --grid-rgb: 48 59 50; }
+/* Capa de medida independiente del bitmap: una celda por píxel lógico. */
+.single-world[data-tone="dark"] { --grid-rgb: 203 215 184; }
+.single-world[data-grid="true"]::after {
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background-image:
+    linear-gradient(to right, rgb(var(--grid-rgb) / .14) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(var(--grid-rgb) / .14) 1px, transparent 1px),
+    linear-gradient(to right, rgb(var(--grid-rgb) / .11) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(var(--grid-rgb) / .11) 1px, transparent 1px);
+  background-size:
+    calc(800% / var(--grid-columns)) calc(800% / var(--grid-rows)),
+    calc(800% / var(--grid-columns)) calc(800% / var(--grid-rows)),
+    calc(100% / var(--grid-columns)) calc(100% / var(--grid-rows)),
+    calc(100% / var(--grid-columns)) calc(100% / var(--grid-rows));
+}
+#single-touch { display: block; width: 100%; height: 100%; padding: 0; border: 0; border-radius: 0; background: transparent; }
+#single-touch:focus-visible { outline-offset: -5px; }
+#single-canvas { display: block; width: 100%; height: 100%; aspect-ratio: 1; image-rendering: pixelated; image-rendering: crisp-edges; }
+
+/* Tres botones redondos. El nombre queda para lectores de pantalla; el dibujo es CSS. */
+.pet-controls { display: flex; justify-content: center; gap: 22px; margin-top: 16px; }
+.pet-controls button { position: relative; width: 46px; height: 46px; padding: 0; border: 0; border-radius: 50%; background: var(--black); color: var(--paper); font-size: 0; box-shadow: 0 3px 0 var(--case-deep); transition: transform .08s ease-out, box-shadow .08s ease-out; }
+.pet-controls button:hover { background: #2b2b2b; }
+.pet-controls button:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--case-deep); }
+.pet-controls button:focus-visible { outline-color: var(--black); }
+.pet-controls button::before { content: ''; position: absolute; inset: 0; margin: auto; background: currentColor; }
+.pet-controls button[aria-pressed="true"], .pet-controls button[aria-expanded="true"] { color: var(--spark); }
+/* Cuadrícula: cuatro celdas. */
+#grid-toggle::before { width: 6px; height: 6px; inset: 0 auto auto 0; margin: 16px 0 0 16px; box-shadow: 8px 0 currentColor, 0 8px currentColor, 8px 8px currentColor; }
+/* Pausa: dos barras; en pausa, un triángulo de reanudar. */
+#pause-pet::before { width: 5px; height: 16px; inset: 0 auto auto 0; margin: 15px 0 0 15px; box-shadow: 10px 0 currentColor; }
+#pause-pet[aria-pressed="true"]::before { width: 15px; height: 16px; margin: 15px 0 0 17px; box-shadow: none; clip-path: polygon(0 0, 100% 50%, 0 100%); }
+/* Su día: tres puntos. */
+#day-toggle::before { width: 5px; height: 5px; border-radius: 50%; inset: 0 auto auto 0; margin: 20.5px 0 0 12px; box-shadow: 8.5px 0 currentColor, 17px 0 currentColor; }
+
+.scene-footer { width: calc(var(--world-size) + 52px); max-width: 100%; }
+#talk-panel { width: 236px; max-width: 100%; margin-inline: auto; }
+#talk-form { margin: 0; }
+.message-field { display: flex; align-items: center; gap: 4px; padding: 3px; border: 2px solid var(--black); border-radius: 999px; background: #faf9f3; }
+.message-field:focus-within { box-shadow: 0 0 0 3px var(--spark); }
+#talk-input { min-width: 0; width: 0; flex: 1; min-height: 38px; padding: 6px 4px 6px 14px; border: 0; border-radius: 999px; background: transparent; color: var(--black); font-size: 14px; }
+#talk-input::placeholder { color: var(--muted); opacity: 1; }
+#talk-input:focus-visible { outline: 0; }
+#talk-send { display: grid; place-items: center; width: 38px; height: 38px; flex-shrink: 0; padding: 0; border: 0; border-radius: 50%; background: var(--black); color: var(--paper); }
+#talk-send:hover:not(:disabled) { background: var(--case); color: var(--black); }
+#talk-send svg { width: 18px; height: 18px; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+/* El juguete no habla: la frase del repertorio local queda solo para lectores de pantalla. */
+#talk-reply { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
+
+#day-details { color: var(--muted); font-size: 12px; }
+#day-details[open] { margin-top: 18px; padding: 0 18px; border: 2px solid var(--black); border-radius: 22px; background: #faf9f3; }
+#day-details > summary { display: none; width: fit-content; margin-inline: auto; min-height: 40px; padding: 10px 12px; cursor: pointer; line-height: 20px; text-underline-offset: 4px; }
+#day-details > summary:hover { color: var(--ink); }
+.day-content { padding: 18px 0 16px; line-height: 1.7; }
+#day-period { margin: 0 0 20px; color: var(--ink); }
+.needs { display: grid; gap: 14px; }
+.need-row { display: grid; grid-template-columns: 76px minmax(0, 1fr) 26px; align-items: center; gap: 16px; }
+.need-row span { text-align: right; font-variant-numeric: tabular-nums; }
+.need-row progress { display: block; width: 100%; height: 4px; overflow: hidden; appearance: none; -webkit-appearance: none; border: 0; border-radius: 0; background: #dce0d1; color: var(--sage-deep); }
+.need-row progress::-webkit-progress-bar { background: #dce0d1; }
+.need-row progress::-webkit-progress-value { background: #7d916d; }
+.need-row progress::-moz-progress-bar { background: #7d916d; }
+.mind-settings { border-top: 1px solid var(--line); margin-top: 24px; padding-top: 18px; }
+.room-activities { margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--line); }
+.room-activities > label { display: block; margin-bottom: 8px; color: var(--ink); }
+.room-choice-row { display: flex; gap: 8px; }
+#room-choice { flex: 1; min-width: 0; min-height: 44px; padding: 8px; border: 1px solid #adb8a0; border-radius: 5px; background: #faf9f3; color: var(--ink); }
+#room-play { min-height: 44px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 5px; background: transparent; color: var(--ink); }
+#room-play:hover { background: var(--sage-soft); }
+#room-description { margin: 10px 0 0; overflow-wrap: anywhere; }
+.mind-toggle { display: flex; align-items: center; gap: 10px; min-height: 44px; color: var(--ink); cursor: pointer; }
+#use-mind { width: 16px; height: 16px; margin: 0; }
+#mind-status { margin: 8px 0; color: var(--ink); }
+#mind-help { margin: 0; }
+.text-button { min-height: 44px; padding: 8px 0; border: 0; background: transparent; color: var(--muted); font-size: inherit; text-align: left; text-underline-offset: 4px; }
+.text-button:hover { color: var(--ink); text-decoration: underline; }
+#storage-note { margin: 18px 0; }
+.archive-links { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+.archive-links a { display: inline-flex; align-items: center; min-height: 40px; text-decoration: none; }
+.archive-links a:hover { text-decoration: underline; color: var(--ink); }
+.noscript-notice { max-width: 40ch; margin: 24px auto; padding: 16px; line-height: 1.6; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+
+@media (max-width: 600px) {
+  .companion { padding: 24px 12px; }
+  #talk-input, #room-choice { font-size: 16px; }
+}
+@media (max-width: 351px) {
+  :root { --world-size: 240px; }
+  .pet-controls { gap: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
+}

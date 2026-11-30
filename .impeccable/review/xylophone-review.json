@@ -1,0 +1,99 @@
+{
+  "date": "2026-11-06T09:22:07.739Z",
+  "ok": true,
+  "browser": "Chrome real",
+  "checks": [
+    "batería y catálogo de archivo conservan sus SHA-256 antes de la revisión",
+    "Toca el xilófono y el selector ejecutan la escena nueva en 390 y 1440 px, sin desbordamiento",
+    "64 fases nuevas dibujadas con píxeles enteros dentro de 48×48 y movimiento visible",
+    "sin errores JavaScript y con batería y archivo intactos después de generar los derivados"
+  ],
+  "errors": [],
+  "failures": [],
+  "layouts": [
+    {
+      "width": 1440,
+      "height": 1000,
+      "native": [
+        48,
+        48
+      ],
+      "side": 288,
+      "cx": 720,
+      "cy": 500,
+      "ratio": 1,
+      "overflow": false,
+      "canvasCount": 1
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "native": [
+        48,
+        48
+      ],
+      "side": 288,
+      "cx": 195,
+      "cy": 422,
+      "ratio": 1,
+      "overflow": false,
+      "canvasCount": 1
+    }
+  ],
+  "hashes": {
+    "room-scenes-play.js": {
+      "expected": "cc7a2a8109949acdb9f1ac43411c9c28bd96ab30f44f37595629f2a37ee8a7bd",
+      "before": "cc7a2a8109949acdb9f1ac43411c9c28bd96ab30f44f37595629f2a37ee8a7bd",
+      "after": "cc7a2a8109949acdb9f1ac43411c9c28bd96ab30f44f37595629f2a37ee8a7bd"
+    },
+    "extra-scenes-a.js": {
+      "expected": "44ba54f31e18eb9505a19acb8de5238a38e0fe18aa150adf8322519ffd1ea3d1",
+      "before": "44ba54f31e18eb9505a19acb8de5238a38e0fe18aa150adf8322519ffd1ea3d1",
+      "after": "44ba54f31e18eb9505a19acb8de5238a38e0fe18aa150adf8322519ffd1ea3d1"
+    }
+  },
+  "artifacts": [
+    {
+      "file": "xylophone-desktop.png",
+      "bytes": 19860
+    },
+    {
+      "file": "xylophone-mobile.png",
+      "bytes": 14396
+    },
+    {
+      "file": "xylophone-contact.png",
+      "bytes": 22160
+    },
+    {
+      "file": "xylophone-before.gif",
+      "bytes": 20158
+    },
+    {
+      "file": "xylophone-after.gif",
+      "bytes": 21438
+    },
+    {
+      "file": "xylophone-comparison.gif",
+      "bytes": 41440
+    }
+  ],
+  "frames": 64,
+  "fps": 8,
+  "seconds": 8,
+  "loopNote": "Cada secuencia se repite al terminar su duración propia durante los ocho segundos de comparación.",
+  "duration": {
+    "before": 5.8,
+    "after": 8
+  },
+  "distinctFrames": 42,
+  "contactTimes": [
+    2.125,
+    2.25,
+    2.375,
+    2.625,
+    2.75,
+    2.875
+  ],
+  "nativeDifferences": 64
+}

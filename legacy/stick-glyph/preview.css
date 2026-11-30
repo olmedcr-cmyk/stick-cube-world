@@ -1,0 +1,10 @@
+:root{color-scheme:light;--paper:#f3f1e8;--ink:#303b32;--muted:#656c5e;--line:#adb8a0;--sage:#cbd7b8;--focus:#28577a}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 'Trebuchet MS',Arial,sans-serif}
+::selection{background:var(--sage);color:var(--ink)}:focus-visible{outline:2px solid var(--focus);outline-offset:4px}
+main{max-width:580px;margin:0 auto;padding:24px 20px 48px;text-align:center}h1{font-size:26px;line-height:1.2;letter-spacing:-.035em;margin:30px 0 8px}p{margin:0 0 16px}.intro{color:var(--muted);font-size:14px}.back{color:var(--ink);display:inline-flex;align-items:center;min-height:48px;text-underline-offset:4px;font-size:14px}
+figure{margin:28px 0 24px}canvas{display:block;width:286px;height:286px;max-width:100%;aspect-ratio:1;height:auto;margin:auto}figcaption{font-size:13px;color:var(--muted);margin-top:16px;font-variant-numeric:tabular-nums}
+button,summary{font:inherit;cursor:pointer;min-height:48px;min-width:48px}button{padding:8px 16px;border:1px solid var(--line);border-radius:5px;background:transparent;color:var(--ink);transition:background-color .15s}button:hover{background:#e4e8d9}button[aria-pressed=true]{background:var(--sage);border-color:#5b7350}button:disabled{cursor:default;opacity:.65}
+.actions,.tools{display:flex;justify-content:center;flex-wrap:wrap;gap:8px}.tools{margin:12px 0 16px}.tools button{border-color:transparent;font-size:14px}.routine{display:inline-flex;min-height:48px;align-items:center;gap:10px;text-align:left;cursor:pointer}.routine input{width:20px;height:20px;accent-color:#5b7350}.small{font-size:13px;color:var(--muted);max-width:44ch;margin:0 auto 16px}
+details{border-top:1px solid var(--line);margin-top:28px;font-size:14px}summary{padding:14px 0;list-style-position:inside}.instructions{padding-top:12px;max-width:48ch;margin:auto}.instructions button{margin-bottom:16px}#native-status{color:var(--ink)}
+@media(max-width:360px){main{padding-inline:16px}h1{font-size:24px}.actions button{padding-inline:12px}}
+@media(prefers-reduced-motion:reduce){button{transition:none}}

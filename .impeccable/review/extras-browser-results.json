@@ -1,0 +1,555 @@
+{
+  "ok": true,
+  "browser": "Chrome real",
+  "viewports": [
+    320,
+    390,
+    793,
+    1280,
+    1440
+  ],
+  "checks": [
+    "100 escenas, identificadores y órdenes únicos, diez familias de diez",
+    "202 fotogramas originales intactos y cinco archivos fuente conservados",
+    "las cien órdenes del catálogo ejecutan su escena correspondiente",
+    "render a ocho fps: cien secuencias distintas, animadas y con coordenadas finitas",
+    "catálogo paginado, diez filtros, búsquedas, vacíos y botones funcionales",
+    "escalera 2→1→0 y límites superior e inferior",
+    "puertas laterales, bordes y cancelación sin traslado residual",
+    "Sorpréndeme respeta todos los bordes del mapa",
+    "la posición alcanzada permanece al recargar",
+    "dormir y despertar conservan el comportamiento anterior",
+    "la persiana cubre las 96×96 celdas de píxeles",
+    "lienzo cuadrado sin desbordamiento en cinco anchuras",
+    "movimiento reducido inicia en pausa",
+    "diez miniaturas de viaje con dos colores exactos y puertas visibles separadas del personaje",
+    "ningún error de JavaScript en Chrome"
+  ],
+  "failures": [],
+  "errors": [],
+  "captures": [
+    "extras-desktop.png",
+    "extras-desktop-full.png",
+    "extras-mobile.png",
+    "extras-mobile-full.png",
+    "extras-user.png",
+    "extras-user-full.png"
+  ],
+  "contacts": [
+    "extras-contact-viajes.png",
+    "extras-contact-deportes.png",
+    "extras-contact-juegos.png",
+    "extras-contact-musica.png",
+    "extras-contact-naturaleza.png",
+    "extras-contact-casa.png",
+    "extras-contact-taller.png",
+    "extras-contact-rutina.png",
+    "extras-contact-curiosidad.png",
+    "extras-contact-fantasia.png"
+  ],
+  "sourceFrames": 202,
+  "sourceFiles": 5,
+  "sampledFrames": 4730,
+  "animationFrames": [
+    {
+      "id": "ladder_up",
+      "frames": 48,
+      "unique": 47
+    },
+    {
+      "id": "ladder_down",
+      "frames": 48,
+      "unique": 47
+    },
+    {
+      "id": "door_right",
+      "frames": 38,
+      "unique": 37
+    },
+    {
+      "id": "door_left",
+      "frames": 38,
+      "unique": 37
+    },
+    {
+      "id": "rope_up",
+      "frames": 53,
+      "unique": 52
+    },
+    {
+      "id": "slide_down",
+      "frames": 35,
+      "unique": 32
+    },
+    {
+      "id": "bridge_right",
+      "frames": 46,
+      "unique": 45
+    },
+    {
+      "id": "crawl_left",
+      "frames": 49,
+      "unique": 49
+    },
+    {
+      "id": "elevator_up",
+      "frames": 41,
+      "unique": 34
+    },
+    {
+      "id": "pole_down",
+      "frames": 37,
+      "unique": 33
+    },
+    {
+      "id": "ball_bounce",
+      "frames": 40,
+      "unique": 35
+    },
+    {
+      "id": "wall_ball",
+      "frames": 45,
+      "unique": 38
+    },
+    {
+      "id": "basketball",
+      "frames": 45,
+      "unique": 22
+    },
+    {
+      "id": "football",
+      "frames": 46,
+      "unique": 36
+    },
+    {
+      "id": "tennis",
+      "frames": 43,
+      "unique": 41
+    },
+    {
+      "id": "table_tennis",
+      "frames": 45,
+      "unique": 33
+    },
+    {
+      "id": "bowling",
+      "frames": 51,
+      "unique": 37
+    },
+    {
+      "id": "golf",
+      "frames": 49,
+      "unique": 21
+    },
+    {
+      "id": "volleyball",
+      "frames": 43,
+      "unique": 39
+    },
+    {
+      "id": "keepy_uppy",
+      "frames": 46,
+      "unique": 5
+    },
+    {
+      "id": "jump_rope",
+      "frames": 41,
+      "unique": 9
+    },
+    {
+      "id": "hula_hoop",
+      "frames": 46,
+      "unique": 5
+    },
+    {
+      "id": "hopscotch",
+      "frames": 49,
+      "unique": 39
+    },
+    {
+      "id": "pogo_stick",
+      "frames": 45,
+      "unique": 5
+    },
+    {
+      "id": "skateboard",
+      "frames": 51,
+      "unique": 21
+    },
+    {
+      "id": "scooter",
+      "frames": 48,
+      "unique": 30
+    },
+    {
+      "id": "roller_skates",
+      "frames": 48,
+      "unique": 11
+    },
+    {
+      "id": "yo_yo",
+      "frames": 45,
+      "unique": 3
+    },
+    {
+      "id": "spinning_top",
+      "frames": 51,
+      "unique": 4
+    },
+    {
+      "id": "kite",
+      "frames": 54,
+      "unique": 30
+    },
+    {
+      "id": "drum",
+      "frames": 45,
+      "unique": 9
+    },
+    {
+      "id": "guitar",
+      "frames": 49,
+      "unique": 8
+    },
+    {
+      "id": "trumpet",
+      "frames": 43,
+      "unique": 5
+    },
+    {
+      "id": "flute",
+      "frames": 48,
+      "unique": 8
+    },
+    {
+      "id": "piano",
+      "frames": 54,
+      "unique": 9
+    },
+    {
+      "id": "violin",
+      "frames": 49,
+      "unique": 19
+    },
+    {
+      "id": "accordion",
+      "frames": 51,
+      "unique": 11
+    },
+    {
+      "id": "maracas",
+      "frames": 43,
+      "unique": 5
+    },
+    {
+      "id": "xylophone",
+      "frames": 48,
+      "unique": 5
+    },
+    {
+      "id": "conduct",
+      "frames": 49,
+      "unique": 7
+    },
+    {
+      "id": "water_plant",
+      "frames": 49,
+      "unique": 35
+    },
+    {
+      "id": "plant_seed",
+      "frames": 57,
+      "unique": 23
+    },
+    {
+      "id": "smell_flower",
+      "frames": 45,
+      "unique": 19
+    },
+    {
+      "id": "catch_butterfly",
+      "frames": 56,
+      "unique": 55
+    },
+    {
+      "id": "feed_bird",
+      "frames": 54,
+      "unique": 21
+    },
+    {
+      "id": "fish",
+      "frames": 62,
+      "unique": 23
+    },
+    {
+      "id": "umbrella",
+      "frames": 49,
+      "unique": 46
+    },
+    {
+      "id": "rake_leaves",
+      "frames": 53,
+      "unique": 12
+    },
+    {
+      "id": "build_snowman",
+      "frames": 57,
+      "unique": 33
+    },
+    {
+      "id": "watch_stars",
+      "frames": 59,
+      "unique": 31
+    },
+    {
+      "id": "clean_window",
+      "frames": 49,
+      "unique": 49
+    },
+    {
+      "id": "sweep",
+      "frames": 45,
+      "unique": 44
+    },
+    {
+      "id": "mop",
+      "frames": 49,
+      "unique": 10
+    },
+    {
+      "id": "vacuum",
+      "frames": 49,
+      "unique": 20
+    },
+    {
+      "id": "dust",
+      "frames": 41,
+      "unique": 24
+    },
+    {
+      "id": "scrub_floor",
+      "frames": 49,
+      "unique": 41
+    },
+    {
+      "id": "wash_dishes",
+      "frames": 49,
+      "unique": 24
+    },
+    {
+      "id": "hang_laundry",
+      "frames": 49,
+      "unique": 13
+    },
+    {
+      "id": "fold_laundry",
+      "frames": 41,
+      "unique": 18
+    },
+    {
+      "id": "paint_wall",
+      "frames": 49,
+      "unique": 44
+    },
+    {
+      "id": "hammer",
+      "frames": 41,
+      "unique": 29
+    },
+    {
+      "id": "saw",
+      "frames": 49,
+      "unique": 15
+    },
+    {
+      "id": "drill",
+      "frames": 41,
+      "unique": 17
+    },
+    {
+      "id": "tighten_screw",
+      "frames": 41,
+      "unique": 11
+    },
+    {
+      "id": "stack_boxes",
+      "frames": 49,
+      "unique": 25
+    },
+    {
+      "id": "push_box",
+      "frames": 49,
+      "unique": 37
+    },
+    {
+      "id": "pull_cart",
+      "frames": 49,
+      "unique": 40
+    },
+    {
+      "id": "measure_wall",
+      "frames": 41,
+      "unique": 15
+    },
+    {
+      "id": "build_bricks",
+      "frames": 57,
+      "unique": 43
+    },
+    {
+      "id": "change_bulb",
+      "frames": 49,
+      "unique": 6
+    },
+    {
+      "id": "brush_teeth",
+      "frames": 41,
+      "unique": 34
+    },
+    {
+      "id": "wash_face",
+      "frames": 45,
+      "unique": 13
+    },
+    {
+      "id": "comb_hair",
+      "frames": 41,
+      "unique": 10
+    },
+    {
+      "id": "drink_water",
+      "frames": 37,
+      "unique": 26
+    },
+    {
+      "id": "eat_apple",
+      "frames": 45,
+      "unique": 38
+    },
+    {
+      "id": "cook_pan",
+      "frames": 49,
+      "unique": 9
+    },
+    {
+      "id": "stir_soup",
+      "frames": 45,
+      "unique": 45
+    },
+    {
+      "id": "make_coffee",
+      "frames": 45,
+      "unique": 15
+    },
+    {
+      "id": "read_book",
+      "frames": 57,
+      "unique": 12
+    },
+    {
+      "id": "write_letter",
+      "frames": 49,
+      "unique": 18
+    },
+    {
+      "id": "magnifying_glass",
+      "frames": 49,
+      "unique": 11
+    },
+    {
+      "id": "telescope",
+      "frames": 53,
+      "unique": 8
+    },
+    {
+      "id": "binoculars",
+      "frames": 41,
+      "unique": 5
+    },
+    {
+      "id": "camera",
+      "frames": 37,
+      "unique": 14
+    },
+    {
+      "id": "open_gift",
+      "frames": 49,
+      "unique": 17
+    },
+    {
+      "id": "blow_bubbles",
+      "frames": 49,
+      "unique": 20
+    },
+    {
+      "id": "paper_plane",
+      "frames": 45,
+      "unique": 27
+    },
+    {
+      "id": "fold_origami",
+      "frames": 57,
+      "unique": 9
+    },
+    {
+      "id": "dominoes",
+      "frames": 45,
+      "unique": 24
+    },
+    {
+      "id": "solve_puzzle",
+      "frames": 49,
+      "unique": 19
+    },
+    {
+      "id": "magic_hat",
+      "frames": 49,
+      "unique": 19
+    },
+    {
+      "id": "float_ball",
+      "frames": 49,
+      "unique": 13
+    },
+    {
+      "id": "robot_dance",
+      "frames": 49,
+      "unique": 4
+    },
+    {
+      "id": "moonwalk",
+      "frames": 49,
+      "unique": 48
+    },
+    {
+      "id": "shadow_puppet",
+      "frames": 49,
+      "unique": 3
+    },
+    {
+      "id": "balance_plate",
+      "frames": 49,
+      "unique": 37
+    },
+    {
+      "id": "balance_feather",
+      "frames": 49,
+      "unique": 37
+    },
+    {
+      "id": "soap_slip",
+      "frames": 41,
+      "unique": 15
+    },
+    {
+      "id": "hide_box",
+      "frames": 49,
+      "unique": 15
+    },
+    {
+      "id": "celebrate_confetti",
+      "frames": 49,
+      "unique": 47
+    }
+  ]
+}

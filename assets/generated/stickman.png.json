@@ -1,0 +1,13 @@
+{
+  "origin": "Exportación mediante CubeApp.makeAtlas() en Canvas de Chrome: 202 fotogramas extraídos del PNG y cuatro GIF, más 156 fotogramas de seis escenas propias en activities.js.",
+  "created": "2026-10-26",
+  "reference": "Copias de los cinco archivos fuente en ../reference/; nombres originales y SHA-256 en ../reference/manifest.json.",
+  "classification": "Fuentes originales conservadas y escenas propias etiquetadas authored. Las escenas reutilizan cabeza y torso del GIF y añaden articulaciones, accesorios y tiempos nuevos. No emulación del firmware.",
+  "metadata": "stickman.json",
+  "width": 256,
+  "height": 1440,
+  "frameWidth": 32,
+  "frameHeight": 32,
+  "frameCount": 358,
+  "sequenceCount": 18
+}

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="8dp"
+    android:background="@drawable/widget_background">
+
+    <ImageView
+        android:id="@+id/widget_image"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:minHeight="16dp"
+        android:scaleType="center"
+        android:contentDescription="@string/widget_open"
+        android:clickable="true"
+        android:focusable="true" />
+
+    <TextView
+        android:id="@+id/widget_action"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:text="@string/app_name"
+        android:textSize="12sp"
+        android:textColor="#303b32" />
+
+    <TextView
+        android:id="@+id/widget_last_visit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:text="@string/widget_first_visit"
+        android:textSize="11sp"
+        android:textColor="#303b32" />
+
+    <Button
+        android:id="@+id/widget_refresh"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:minWidth="48dp"
+        android:minHeight="48dp"
+        android:padding="0dp"
+        android:background="@drawable/widget_button"
+        android:text="@string/widget_refresh"
+        android:textAllCaps="false"
+        android:textSize="12sp"
+        android:textColor="#303b32"
+        android:contentDescription="@string/widget_refresh_description" />
+</LinearLayout>

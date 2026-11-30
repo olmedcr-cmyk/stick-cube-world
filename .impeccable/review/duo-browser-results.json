@@ -1,0 +1,236 @@
+{
+  "ok": true,
+  "browser": "Chrome real",
+  "viewports": [
+    320,
+    390,
+    793,
+    1280,
+    1440
+  ],
+  "checks": [
+    "dos cuadrados planos, ocho juegos y dos identidades desde el inicio",
+    "selección y necesidades independientes, mensajes dirigidos y nombres explícitos",
+    "un mensaje para ambos produce una respuesta por personaje, sin duplicación",
+    "ocho juegos recorren acercamiento, actividad y regreso, con un único objeto compartido",
+    "Pip también cruza a la casa de Stick y conserva su identidad",
+    "pausa conjunta congela acciones, posiciones y necesidades; separar cancela sin recompensas",
+    "una orden individual interrumpe el juego; dormir, oscuridad y negación bloquean lo compartido",
+    "las cien aventuras siguen disponibles para Pip y mantienen separado el estado de Stick",
+    "Su mundo conserva el mapa individual y no oculta un juego compartido activo",
+    "estados propios y relación persisten; el diálogo no se guarda ni se restaura",
+    "migración de Stick conserva memoria, necesidades, mapa, persiana y autonomía",
+    "almacenamiento dañado y valores inválidos no impiden arrancar",
+    "dos cuadrados sin deformación ni desbordamiento en cinco anchuras",
+    "movimiento reducido pausa los dos personajes y la escena común",
+    "Chrome no registra errores de JavaScript",
+    "un guardado de pareja corrupto recupera el legado válido de Stick"
+  ],
+  "failures": [],
+  "errors": [],
+  "captures": [
+    "duo-desktop.png",
+    "duo-desktop-full.png",
+    "duo-mobile.png",
+    "duo-mobile-full.png",
+    "duo-user.png",
+    "duo-user-full.png"
+  ],
+  "initialColors": [
+    "203,215,184,255",
+    "155,173,136,255",
+    "220,228,204,255",
+    "48,59,50,255"
+  ],
+  "sharedScenes": [
+    {
+      "kind": "greet",
+      "playActors": [
+        {
+          "id": "stick",
+          "x": 46,
+          "top": 38,
+          "variant": "stick"
+        },
+        {
+          "id": "pip",
+          "x": 82,
+          "top": 38,
+          "variant": "pip"
+        }
+      ],
+      "objects": []
+    },
+    {
+      "kind": "visit",
+      "playActors": [
+        {
+          "id": "stick",
+          "x": 90,
+          "top": 38,
+          "variant": "stick"
+        },
+        {
+          "id": "pip",
+          "x": 112,
+          "top": 38,
+          "variant": "pip"
+        }
+      ],
+      "objects": []
+    },
+    {
+      "kind": "ball",
+      "playActors": [
+        {
+          "id": "stick",
+          "x": 46,
+          "top": 38,
+          "variant": "stick"
+        },
+        {
+          "id": "pip",
+          "x": 82,
+          "top": 38,
+          "variant": "pip"
+        }
+      ],
+      "objects": [
+        {
+          "type": "ball",
+          "x": 55,
+          "y": 45,
+          "owner": null
+        }
+      ]
+    },
+    {
+      "kind": "high_five",
+      "playActors": [
+        {
+          "id": "stick",
+          "x": 56,
+          "top": 38,
+          "variant": "stick"
+        },
+        {
+          "id": "pip",
+          "x": 72,
+          "top": 38,
+          "variant": "pip"
+        }
+      ],
+      "objects": []
+    },
+    {
+      "kind": "tug",
+      "playActors": [
+        {
+          "id": "stick",
+          "x": 45,
+          "top": 38,
+          "variant": "stick"
+        },
+        {
+          "id": "pip",
+          "x": 81,
+          "top": 38,
+          "variant": "pip"
+        }
+      ],
+      "objects": [
+        {
+          "type": "rope",
+          "x": 63,
+          "y": 49,
+          "owner": null
+        }
+      ]
+    },
+    {
+      "kind": "help",
+      "playActors": [
+        {
+          "id": "stick",
+          "x": 53,
+          "top": 38,
+          "variant": "stick"
+        },
+        {
+          "id": "pip",
+          "x": 75,
+          "top": 38,
+          "variant": "pip"
+        }
+      ],
+      "objects": [
+        {
+          "type": "box",
+          "x": 64,
+          "y": 54,
+          "owner": null
+        }
+      ]
+    },
+    {
+      "kind": "gift",
+      "playActors": [
+        {
+          "id": "stick",
+          "x": 53,
+          "top": 38,
+          "variant": "stick"
+        },
+        {
+          "id": "pip",
+          "x": 75,
+          "top": 38,
+          "variant": "pip"
+        }
+      ],
+      "objects": [
+        {
+          "type": "gift",
+          "x": 59,
+          "y": 47,
+          "owner": 0
+        }
+      ]
+    },
+    {
+      "kind": "dance",
+      "playActors": [
+        {
+          "id": "stick",
+          "x": 46,
+          "top": 37,
+          "variant": "stick"
+        },
+        {
+          "id": "pip",
+          "x": 82,
+          "top": 38,
+          "variant": "pip"
+        }
+      ],
+      "objects": []
+    }
+  ],
+  "focal": {
+    "migration": {
+      "date": "2026-10-27",
+      "scope": "JSON de pareja corrupto + legado válido: memoria, necesidades, mapa, persiana, autonomía y conservación del original",
+      "ok": true
+    },
+    "captures": {
+      "date": "2026-10-27",
+      "scope": "Confirmación visible tras ajuste de contraste",
+      "files": [
+        "duo-desktop.png",
+        "duo-mobile.png",
+        "duo-user.png"
+      ],
+      "ok": true
+    }
+  }
+}

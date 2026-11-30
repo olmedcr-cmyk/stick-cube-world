@@ -1,0 +1,24 @@
+{
+  "name": "stick-cube-world",
+  "version": "0.3.0",
+  "private": true,
+  "description": "Mascota virtual de píxeles con IA que reacciona sin hablar: Claude decide sus gestos, ElevenLabs transcribe tu voz y se publica en Cloudflare Workers. Sin dependencias.",
+  "type": "commonjs",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test --test-timeout=20000 tests/*.test.cjs tests/*.test.mjs android/tests/bundle.test.cjs",
+    "dev": "node server/stick-server.mjs",
+    "ensayo": "node tests/reactive-demo-server.mjs 8791 40 1200",
+    "estatico": "python3 -m http.server 8765 --bind 127.0.0.1",
+    "build": "node tools/build_worker_site.mjs",
+    "deploy": "node tools/build_worker_site.mjs && npx wrangler deploy"
+  },
+  "keywords": [
+    "virtual-pet", "mascota-virtual", "pixel-art", "tamagotchi", "cube-world", "radica",
+    "stickman", "ai-agent", "reactive-agent", "claude", "anthropic", "structured-output",
+    "elevenlabs", "speech-to-text", "voice-activity-detection", "cloudflare-workers",
+    "durable-objects", "vanilla-js", "zero-dependencies", "ollama", "android-widget"
+  ],
+  "license": "MIT",
+  "homepage": "https://stick.olmedcr.workers.dev"
+}

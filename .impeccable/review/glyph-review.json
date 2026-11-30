@@ -1,0 +1,21 @@
+{
+  "ok": true,
+  "surface": "vista web; no demuestra funcionamiento del hardware Glyph",
+  "checks": [
+    "tres acciones, movimiento real de Canvas y pausa estable",
+    "cuadrícula activable",
+    "1280, 390 y 320 px sin desbordamientos; controles de 48 px",
+    "la web distingue simulación de hardware",
+    "rutina automática seleccionable",
+    "movimiento reducido empieza pausado",
+    "sin errores HTTP ni JavaScript"
+  ],
+  "captures": [
+    "glyph-idle.png",
+    "glyph-walk.png",
+    "glyph-sleep.png",
+    "glyph-1280.png",
+    "glyph-390.png",
+    "glyph-320.png"
+  ]
+}

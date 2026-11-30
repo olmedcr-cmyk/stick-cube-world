@@ -1,0 +1,134 @@
+{
+  "date": "2026-11-06T10:00:14.282Z",
+  "ok": true,
+  "browser": "Chrome real",
+  "checks": [
+    "un guardado previo sin showGrid migra a cuadrícula apagada y conserva sus preferencias y memoria",
+    "activar la cuadrícula no altera ni un píxel del bitmap ni la memoria de la mascota pausada",
+    "Space apaga y vuelve a activar el control con foco sin cambiar el bitmap pausado",
+    "la selección de cuadrícula persiste al recargar sin sustituir la memoria existente",
+    "la cuadrícula mantiene el cuadrado centrado y los tres botones de al menos 44px en 1440,390 y320",
+    "durante el sueño el fondo oscuro usa una cuadrícula clara sin cambiar el bitmap al apagarla",
+    "la carga y recarga reciben los scripts completos sin errores de red ni JavaScript"
+  ],
+  "failures": [],
+  "errors": [],
+  "networkErrors": [],
+  "httpErrors": [],
+  "layouts": [
+    {
+      "width": 1440,
+      "height": 1000,
+      "native": [
+        48,
+        48
+      ],
+      "side": 288,
+      "ratio": 1,
+      "cx": 720,
+      "cy": 500,
+      "overflow": false,
+      "buttons": [
+        {
+          "id": "talk-toggle",
+          "width": 74.171875,
+          "height": 44
+        },
+        {
+          "id": "pause-pet",
+          "width": 84.296875,
+          "height": 44
+        },
+        {
+          "id": "grid-toggle",
+          "width": 91.921875,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "native": [
+        48,
+        48
+      ],
+      "side": 288,
+      "ratio": 1,
+      "cx": 195,
+      "cy": 422,
+      "overflow": false,
+      "buttons": [
+        {
+          "id": "talk-toggle",
+          "width": 74.171875,
+          "height": 44
+        },
+        {
+          "id": "pause-pet",
+          "width": 84.296875,
+          "height": 44
+        },
+        {
+          "id": "grid-toggle",
+          "width": 91.921875,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "height": 844,
+      "native": [
+        48,
+        48
+      ],
+      "side": 240,
+      "ratio": 1,
+      "cx": 160,
+      "cy": 422,
+      "overflow": false,
+      "buttons": [
+        {
+          "id": "talk-toggle",
+          "width": 74.171875,
+          "height": 44
+        },
+        {
+          "id": "pause-pet",
+          "width": 84.296875,
+          "height": 44
+        },
+        {
+          "id": "grid-toggle",
+          "width": 91.921875,
+          "height": 44
+        }
+      ]
+    }
+  ],
+  "captures": [
+    "grid-1440.png",
+    "grid-390.png",
+    "grid-320.png",
+    "grid-closeup.png",
+    "grid-dark.png"
+  ],
+  "overlay": {
+    "content": "\"\"",
+    "pointerEvents": "none",
+    "backgroundImage": "linear-gradient(to right, rgba(48, 59, 50, 0.14) 1px, rgba(0, 0, 0, 0) 1px), linear-gradient(rgba(48, 59, 50, 0.14) 1px, rgba(0, 0, 0, 0) 1px), linear-gradient(to right, rgba(48, 59, 50, 0.11) 1px, rgba(0, 0, 0, 0) 1px), linear-gradient(rgba(48, 59, 50, 0.11) 1px, rgba(0, 0, 0, 0) 1px)",
+    "backgroundSize": "16.6667% 16.6667%, 16.6667% 16.6667%, 2.08333% 2.08333%, 2.08333% 2.08333%",
+    "columns": "48",
+    "rows": "48"
+  },
+  "persisted": {
+    "useMind": false,
+    "showGrid": true
+  },
+  "dark": {
+    "tone": "dark",
+    "rgb": "203 215 184",
+    "image": "linear-gradient(to right, rgba(203, 215, 184, 0.14) 1px, rgba(0, 0, 0, 0) 1px), linear-gradient(rgba(203, 215, 184, 0.14) 1px, rgba(0, 0, 0, 0) 1px), linear-gradient(to right, rgba(203, 215, 184, 0.11) 1px, rgba(0, 0, 0, 0) 1px), linear-gradient(rgba(203, 215, 184, 0.11) 1px, rgba(0, 0, 0, 0) 1px)"
+  }
+}

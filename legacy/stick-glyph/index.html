@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Stick · Glyph</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="preview.css">
+  <script src="stick13.js" defer></script>
+  <script src="preview.js" defer></script>
+</head>
+<body>
+  <main>
+    <a class="back" href="../../index.html">Volver a Stick</a>
+    <h1>Stick, un poco más pequeño.</h1>
+    <p class="intro">Su primer mundo en el Glyph de tu Phone (4a) Pro.</p>
+    <figure>
+      <canvas id="matrix" width="312" height="312" role="img" aria-label="Stick de pie en una matriz circular de 13 por 13"></canvas>
+      <figcaption>13 × 13 <span aria-hidden="true">·</span> 137 luces</figcaption>
+    </figure>
+    <div class="actions" aria-label="Animaciones de prueba">
+      <button type="button" data-action="idle" aria-pressed="true">De pie</button>
+      <button type="button" data-action="walk" aria-pressed="false">Caminar</button>
+      <button type="button" data-action="sleep" aria-pressed="false">Dormir</button>
+    </div>
+    <div class="tools">
+      <button id="pause" type="button" aria-pressed="false">Pausar</button>
+      <button id="grid" type="button" aria-pressed="false">Ver cuadrícula</button>
+    </div>
+    <label class="routine"><input id="automatic" type="checkbox"> Elegir según la hora</label>
+    <p id="routine-note" class="small">De día curiosea y pasea; desde las 22:00 hasta las 07:00 duerme.</p>
+    <details>
+      <summary>Probar en el teléfono</summary>
+      <div class="instructions">
+        <p>En la app Android, activa Stick en Ajustes → Glyph Interface → Flip to Glyph → Always-on Glyph Toy.</p>
+        <button id="activate" type="button">Abrir ajustes Glyph</button>
+        <p id="native-status" role="status">Esta es una vista previa. Para encender las luces hace falta instalar la app en tu Nothing.</p>
+        <p class="small">La primera prueba reproduce ráfagas de 4 segundos al activarse y al recibir el evento de cada minuto. Su funcionamiento con el teléfono bloqueado está pendiente de comprobar.</p>
+      </div>
+    </details>
+  </main>
+</body>
+</html>
